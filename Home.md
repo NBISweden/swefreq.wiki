@@ -1,0 +1,7 @@
+# Swefreq wiki
+
+## Swefreq NG project
+* Project [2-page brief](https://docs.google.com/document/d/1x04XK_hGfHkH433W47KdZfdRWXTZjpTGeb512FY5YLI/edit?pli=1#)
+* [Gdrive folder](https://bit.ly/swefreqng)
+* Initial list of [User stories](https://docs.google.com/spreadsheets/d/1512h3HQKsSwIGTZVEaIO5jjKDiDd0q7ZUwpVlPVtnPg/edit#gid=0) from kick-off workshop
+* [Redmine project](https://projects.bils.se/projects/swefreq-ng) (NBIS internal)
