@@ -7,7 +7,7 @@
 
 ### "The development system"
 
-* One development web server
+* One (semi-public) development web server
 * One corresponding database server
 
 ### "The web proxy"
@@ -53,6 +53,11 @@ _Question_:   Where does the switchover for the live web server happen?
 
 _Concern_:    We can not allow data in the databases to deviate from the data loaded form files over time, e.g., by modifying the data in the MongoDB instance.
 
-###Web servers
+###Web servers (WIP)
 
 * The web servers run the `swefreq-browser` as well as the Tornado server in `swefreq` (which includes running a small MySQL database of users).
+
+* Web server life cycle:
+
+ 1. A web server container is deployed with Ansible.
+ 2. The web server container hangs around until it's replaced.
