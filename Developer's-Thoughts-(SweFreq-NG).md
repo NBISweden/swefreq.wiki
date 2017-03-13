@@ -37,7 +37,6 @@
 * Database server life cycle:
 
  1. Initial deployment of container
-    - MySQL database instance (for Tornado)
     - MongoDB database instance (for swefreq-browser)
  2. Life as a development database server
     - Data gets loaded and tested
@@ -56,4 +55,4 @@ _Concern_:    We can not allow data in the databases to deviate from the data lo
 
 ###Web servers
 
-To be continued.
+* The web servers run the `swefreq-browser` as well as the Tornado server in `swefreq` (which includes running a small MySQL database of users).
