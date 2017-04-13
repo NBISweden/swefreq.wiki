@@ -5,4 +5,4 @@
 * Investigate gnomad browser as replacement for Exac
 * Sort out backup of Hertz and mysql database
 
-Next sprint review *28 April, 11:00*
+Next sprint review **28 April, 11:00**
