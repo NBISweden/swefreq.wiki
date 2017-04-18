@@ -1,0 +1,1 @@
+![Database schema](https://raw.githubusercontent.com/NBISweden/swefreq/feature/new-schema-mockup/schema.dot.png)
