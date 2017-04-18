@@ -1,1 +1,1 @@
-We can haz footers?
+We can has footer!
