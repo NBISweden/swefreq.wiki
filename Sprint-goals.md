@@ -5,4 +5,11 @@
 * Investigate gnomad browser as replacement for Exac
 * Sort out backup of Hertz and mysql database
 
-Next sprint review **28 April, 11:00**
+Sprint review **28 April, 11:00**
+* Introduce Study and relevant metadata to the db schema
+  * **Johan R** to provide relevant field
+* First step: user login
+* gnomad should work
+* backup
+  * user db backed up every hour
+  * off-site backup at UU IT - TSM
