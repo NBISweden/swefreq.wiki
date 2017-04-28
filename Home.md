@@ -6,6 +6,7 @@
 * [Gdrive folder](https://bit.ly/swefreqng)
 * Initial list of [User stories](https://docs.google.com/spreadsheets/d/1512h3HQKsSwIGTZVEaIO5jjKDiDd0q7ZUwpVlPVtnPg/edit#gid=0) from kick-off workshop
 * [Redmine project](https://projects.bils.se/projects/swefreq-ng) (NBIS internal)
+* [Google Hangout](https://hangouts.google.com/hangouts/_/scilifelab.se/swefreq)
 
 ### Project activities
 * [Sprint goals](https://github.com/NBISweden/swefreq/wiki/Sprint-goals)
