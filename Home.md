@@ -10,3 +10,4 @@
 ### Project activities
 * [Sprint goals](https://github.com/NBISweden/swefreq/wiki/Sprint-goals)
 * [Developer's Thoughts](https://github.com/NBISweden/swefreq/wiki/Developer's-Thoughts-(SweFreq-NG))
+* [Database schema](https://github.com/NBISweden/swefreq/wiki/Database-Schema)
