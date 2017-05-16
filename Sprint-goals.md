@@ -5,7 +5,7 @@
 * User survey
 * Study and dataset metadata specifications
 
-Sprint review **7 June, 14:00**
+Sprint review **7 June, 14:00 - E10:3314**
 
 ## Sprint 5
 * Reproduce current site user management with data held in new schema (done)
