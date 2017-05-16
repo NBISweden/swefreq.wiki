@@ -8,9 +8,9 @@
 Sprint review **7 June, 14:00 - E10:3314**
 
 ## Sprint 5
-* Reproduce current site user management with data held in new schema (done)
+* Reproduce current site user management with data held in new schema (**done**)
 * Merge local Exac changes to gnomad code base
-* Move data to right location for off-site backup (done)
+* Move data to right location for off-site backup (**done**)
 * Study and dataset metadata specifications
 * User survey
 
