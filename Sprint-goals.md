@@ -4,7 +4,7 @@
 * Study and dataset metadata specifications
 * Investigate vcf-miner
 
-Sprint review ** 28 June, 10:00 - E10:3314**
+Sprint review **28 June, 10:00 - E10:3314**
 
 ## Sprint 6
 * Merge local Exac changes to gnomad code base
