@@ -1,4 +1,4 @@
-## Sprint 6
+## Sprint 7
 * Reproduce current site dataset info with data held in new schema
 * User survey
 * Study and dataset metadata specifications
