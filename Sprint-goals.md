@@ -1,4 +1,12 @@
 ## Sprint 6
+* Reproduce current site dataset info with data held in new schema
+* User survey
+* Study and dataset metadata specifications
+* Investigate vcf-miner
+
+Sprint review ** 28 June, 10:00 - E10:3314**
+
+## Sprint 6
 * Merge local Exac changes to gnomad code base
 * Fix download response delay
 * Reproduce current site dataset info with data held in new schema
