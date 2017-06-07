@@ -1,1 +1,1 @@
-![Database schema](https://raw.githubusercontent.com/NBISweden/swefreq/feature/new-schema-mockup/sql/schema.dot.png)
+![Database schema](https://raw.githubusercontent.com/NBISweden/swefreq/develop/sql/schema.dot.png)
