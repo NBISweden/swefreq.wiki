@@ -1,7 +1,7 @@
 ## Sprint 8
-* Rebuild the swefreq start page
 * Make a dataset page template
   * Include a second "fake" dataset
+* Rebuild the swefreq start page
 * Investigate vcf-miner (& Gnomad)
 
 Sprint review **28 August, 10:00 - E10:2314**
