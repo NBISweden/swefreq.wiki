@@ -1,3 +1,4 @@
+<pre>
 Study
 Study_pk (int)
 PI_name (text)
@@ -43,3 +44,4 @@ Dataset_file_pk (int)
 Dataset_version_pk (int)
 name (text)
 uri (text)
+</pre>
