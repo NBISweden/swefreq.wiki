@@ -1,4 +1,4 @@
-<pre>
+
 **Study**
 Study_pk (int)
 PI_name (text)
@@ -30,18 +30,17 @@ DatasetSize (int) [number of sequences aggregated over]
 
 
 **Dataset_version**
-Dataset_version_pk (int)
-Dataset_pk (int)
-version (text)
-ts (timestamp)
-is_current (bool)
-_VariantCallingRef (text) [ref to method description for variant calling, t.ex. PMID or DOI] <optional>_
-_description (text) <optional>_
-terms_ref (text) [ref to terms description]
+*Dataset_version_pk (int)
+*Dataset_pk (int)
+*version (text)
+*ts (timestamp)
+*is_current (bool)
+*_VariantCallingRef (text) [ref to method description for variant calling, t.ex. PMID or DOI] <optional>_
+*_description (text) <optional>_
+*terms_ref (text) [ref to terms description]
 
 **Dataset_file**
 Dataset_file_pk (int)
 Dataset_version_pk (int)
 name (text)
 uri (text)
-</pre>
