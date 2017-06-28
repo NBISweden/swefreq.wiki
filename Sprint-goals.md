@@ -1,3 +1,10 @@
+## Sprint 8
+* Rebuild the swefreq start page
+* Make a SweGen page
+* Investigate vcf-miner (& Gnomad)
+
+Sprint review **28 August, 10:00 - E10:2314**
+
 ## Sprint 7
 * Reproduce current site dataset info with data held in new schema
 * User survey
