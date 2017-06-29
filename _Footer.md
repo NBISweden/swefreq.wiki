@@ -1,1 +1,0 @@
-We can has footer!
