@@ -53,7 +53,7 @@ _Question_:   Where does the switchover for the live web server happen?
 
 _Concern_:    We can not allow data in the databases to deviate from the data loaded form files over time, e.g., by modifying the data in the MongoDB instance.
 
-###Web servers (WIP)
+### Web servers (WIP)
 
 * The web servers run the `swefreq-browser` as well as the Tornado server in `swefreq` (which includes running a small MySQL database of users).
 
