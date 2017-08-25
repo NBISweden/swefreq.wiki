@@ -35,6 +35,7 @@ Dataset_pk (int)
 version (text)
 ts (timestamp)
 is_current (bool)
+Dataset_doi (text)
 VariantCallingRef (text) [ref to method description for variant calling, t.ex. PMID or DOI] (optional)
 description (text) (optional)
 terms_ref (text) [ref to terms description]
