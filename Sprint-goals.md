@@ -1,3 +1,11 @@
+## Sprint 9
+* Make a dataset page template
+* Finalize rebuild of the swefreq start page
+* Extend db schema for private datasets
+* Extend db schema for temporary file links
+
+Sprint review **11 September, 15:00 - E10:3314**
+
 ## Sprint 8
 * Make a dataset page template
   * Include a second "fake" dataset
