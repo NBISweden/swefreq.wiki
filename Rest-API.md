@@ -226,7 +226,7 @@ POST
 
 ## /api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;
 
-This should be the same information as for the [`/api/datasets/&lt;dataset&gt;`](#apidatasetsdataset) endpoint but from the perspective of the requested version.
+This should be the same information as for the [`/api/datasets/<dataset>`](#apidatasetsdataset) endpoint but from the perspective of the requested version.
 
 ## /api/beacon/info
 
