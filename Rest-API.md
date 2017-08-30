@@ -18,6 +18,14 @@ These are the API endpoints:
 <dt>/api/beacon/query<dd>Query the beacon
 </dl>
 
+## /api/users/me
+
+```javascript
+{
+    user: "...",
+    email: "..."
+}
+```
 
 ## /api/datasets
 
