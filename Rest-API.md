@@ -1,8 +1,10 @@
 Documentation of the REST API.
 
+## Table of contents
 
+[Overview](#overview)
 
-These are the API endpoints:
+## Overview
 
 <dl>
 <dt>/api/users/me<dd>Information about the current user
