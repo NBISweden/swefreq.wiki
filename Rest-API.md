@@ -19,7 +19,7 @@ These are the API endpoints:
 </dl>
 
 
-## List dataset structure
+## /api/datasets
 
 A list of json objects (filtered on server so unavilable datasets are not shown):
 
@@ -56,7 +56,7 @@ A list of json objects (filtered on server so unavilable datasets are not shown)
 
 This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `user` and `dataset_logo` tables. It's possible to also include study information on the main page, but then we're joining 2 more tables.
 
-## Get single dataset information
+## /api/datasets/&lt;dataset&gt;
 
 ```javascript
 {
