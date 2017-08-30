@@ -129,6 +129,13 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
     is_admin: False,
     has_access: False,
 
+    files: [
+        {
+           name: "...",
+           uri: "..."
+        }
+    ],
+
     sample_set: {
         ethnicity: "...",
         collection: "...",
@@ -254,6 +261,13 @@ This should be the same information as for the `/api/datasets/&lt;dataset&gt;` e
 
     is_admin: False,
     has_access: False,
+
+    files: [
+        {
+           name: "...",
+           uri: "..."
+        }
+    ],
 
     sample_set: {
         ethnicity: "...",
