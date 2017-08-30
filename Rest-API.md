@@ -145,3 +145,23 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
     }
 }
 ```
+
+## /api/datasets/&lt;dataset&gt;/logo
+
+Returns a binary stream representing the logo in the format of the Content-Type.
+
+## /api/datasets/&lt;dataset&gt;/users
+
+## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request
+
+## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve
+
+## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke
+
+## /api/datasets/&lt;dataset&gt;/versions
+
+## /api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;
+
+## /api/beacon/info
+
+## /api/beacon/query
