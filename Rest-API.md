@@ -47,7 +47,8 @@ A list of json objects (filtered on server so unavilable datasets are not shown)
 
         has_logo: False,
 
-    
+        is_admin: False,
+        has_access: False,
     },
     ...
 ]
