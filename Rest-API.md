@@ -2,7 +2,20 @@ Documentation of the REST API.
 
 ## Table of contents
 
-[Overview](#overview)
+- [Overview](#overview)
+- [/api/users/me](#apiusersme)
+- [/api/countries](#apicountries)
+- [/api/datasets](#apidatasets)
+- [/api/datasets/&lt;dataset&gt;](#apidatasetsdataset)
+- [/api/datasets/&lt;dataset&gt;/logo](#apidatasetsdatasetlogo)
+- [/api/datasets/&lt;dataset&gt;/users](#apidatasetsdatasetusers)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request](#apidatasetsdatasetusersusersrequest)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve](#apidatasetsdatasetusersusersapprove)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke](#apidatasetsdatasetusersusersrevoke)
+- [/api/datasets/&lt;dataset&gt;/versions](#apidatasetsdatasetversions)
+- [/api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;](#apidatasetsdatasetversionsversion)
+- [/api/beacon/info](#apibeaconinfo)
+- [/api/beacon/query](#apibeaconquery)
 
 ## Overview
 
