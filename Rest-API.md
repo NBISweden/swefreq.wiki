@@ -180,6 +180,8 @@ POST with the following:
 }
 ```
 
+Return value is either a 200 or a 400 HTTP status depending on success/failure of the action.
+
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve
 
 POST (can this be empty, it's the same information as in the URL)
