@@ -1,3 +1,7 @@
+Documentation of the REST API.
+
+
+
 ## List dataset structure
 
 A list of json objects (filtered on server so unavilable datasets are not shown):
