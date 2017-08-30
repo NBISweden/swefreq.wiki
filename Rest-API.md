@@ -154,7 +154,15 @@ Returns a binary stream representing the logo in the format of the Content-Type.
 
 ```javascript
 [
-    { name: "...", email: "...", affiliation: "...", country: "...", has_access: False, is_admin: False, wants_newsletter: False
+    {
+        name: "...",
+        email: "...",
+        affiliation: "...",
+        country: "...",
+        has_access: False,
+        is_admin: False,
+        wants_newsletter: False
+    },
     ...
 ]
 ```
@@ -174,14 +182,144 @@ POST with the following:
 
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve
 
-POST
+POST (can this be empty, it's the same information as in the URL)
+
+```javascript
+{
+    email: "...",
+    dataset: "...",
+}
+```
 
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke
 
+POST
+
+```javascript
+{
+    email: "...",
+    dataset: "...",
+}
+```
+
 ## /api/datasets/&lt;dataset&gt;/versions
+
+```javascript
+[
+    {
+        name: "...",
+        version_ts: "2017-08-23T12:00:00",
+    },
+]
+```
 
 ## /api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;
 
+This should be the same information as for the `/api/datasets/&lt;dataset&gt;` endpoint but from the perspective of the requested version.
+
+```javascript
+{
+    short_name: "...",
+    full_name: "...",
+    browser_uri: "...",
+    beacon_uri: "...",
+    avg_seq_depth: 0.0,
+    seq_type: "...",
+    seq_tech: "...",
+    seq_center: "...",
+    dataset_size: 0,
+
+    version: {
+        name: "...",
+        version_ts: "2017-08-23T12:00:00",
+        description: "...",
+        terms: "...",
+        var_call_ref: "...",
+        available_from: "2017-08-23T12:00:00",
+    },
+
+    versions: [
+        {
+            name: "...",
+            version_ts: "2017-08-23T12:00:00",
+        },
+        ...
+    ],
+
+    has_logo: False,
+
+    is_admin: False,
+    has_access: False,
+
+    sample_set: {
+        ethnicity: "...",
+        collection: "...",
+        sample_size: 0,
+    },
+
+    study: {
+        pi_name: "...",
+        pi_email: "...",
+        contact_name: "...",
+        contact_email: "...",
+        title: "...",
+        description: "...",
+        ts: "2017-08-23T12:00:00",
+        doi: "...",
+    }
+}
+```
+
 ## /api/beacon/info
 
+```
+{
+    id: "...",
+    name: "...",
+    organisation: "...",
+    api: "...",
+    datasets: [
+        id: "...",
+        reference: "...",
+    ],
+    homepage: "...",
+    queries: [
+        "...",
+        ...
+    ]
+}
+```
+
 ## /api/beacon/query
+
+Request has the get parameters:
+
+```javascript
+chrom: "...",
+pos: 0,
+dataset: "...",
+referenceAllele: "...",
+allele: "...",
+refernce: "..."
+```
+
+Response JSON:
+
+```javascript
+{
+    response: {
+        exists: False,
+        observed: 0,
+        externalUrl: "..."
+    },
+    query: {
+        chromosome: "...",
+        position: 0,
+        referenceAllele: "...",
+        allele: "...",
+        dataset: "...",
+        reference: "..."
+    }
+    beacon: "..."
+}
+```
