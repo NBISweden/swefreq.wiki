@@ -1,5 +1,7 @@
 Documentation of the REST API.
 
+
+
 These are the API endpoints:
 
 <dl>
@@ -25,6 +27,16 @@ These are the API endpoints:
     user: "...",
     email: "..."
 }
+```
+
+## /api/countries
+
+```javascript
+[
+    'Angola',
+    'Azerbadjan',
+    ...
+]
 ```
 
 ## /api/datasets
