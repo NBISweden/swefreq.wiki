@@ -115,14 +115,6 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
         var_call_ref: "...",
     },
 
-    versions: [
-        {
-            name: "...",
-            version_ts: "2017-08-23T12:00:00",
-        },
-        ...
-    ],
-
     has_logo: False,
 
     is_admin: False,
