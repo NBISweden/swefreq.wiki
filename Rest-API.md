@@ -1,5 +1,22 @@
 Documentation of the REST API.
 
+These are the API endpoints:
+
+<dl>
+<dt>/api/users/me<dd>Information about the current user
+<dt>/api/countries<dd>A list of all countries on the planet.
+<dt>/api/datasets<dd>List datasets (should paginate by default)
+<dt>/api/datasets/&lt;dataset&gt;<dd>Detailed information on the current dataset. This one should also return information about the users access rights (unnecessary to add an extra API call for that).
+<dt>/api/datasets/&lt;dataset&gt;/logo<dd>The dataset logo (in image)
+<dt>/api/datasets/&lt;dataset&gt;/users<dd>Protected. List users for dataset
+<dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request<dd>Request access
+<dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve<dd>Protected. Approve user
+<dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke<dd>Protected. Revoke user
+<dt>/api/datasets/&lt;dataset&gt;/versions<dd>List available versions
+<dt>/api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;<dd>Information about a specific version.
+<dt>/api/beacon/info<dd>Information about the beacon
+<dt>/api/beacon/query<dd>Query the beacon
+</dl>
 
 
 ## List dataset structure
