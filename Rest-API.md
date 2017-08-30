@@ -133,7 +133,8 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
         {
            name: "...",
            uri: "..."
-        }
+        },
+        ...
     ],
 
     sample_set: {
@@ -266,7 +267,8 @@ This should be the same information as for the `/api/datasets/&lt;dataset&gt;` e
         {
            name: "...",
            uri: "..."
-        }
+        },
+        ...
     ],
 
     sample_set: {
