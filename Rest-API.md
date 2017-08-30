@@ -152,9 +152,29 @@ Returns a binary stream representing the logo in the format of the Content-Type.
 
 ## /api/datasets/&lt;dataset&gt;/users
 
+```javascript
+[
+    { name: "...", email: "...", affiliation: "...", country: "...", has_access: False, is_admin: False, wants_newsletter: False
+    ...
+]
+```
+
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request
 
+POST with the following:
+```javascript
+{
+    userName: "...",
+    email: "...",
+    affiliation: "...",
+    country: "...",
+    newsletter: "..."
+}
+```
+
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve
+
+POST
 
 ## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke
 
