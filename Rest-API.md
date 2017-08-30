@@ -58,6 +58,8 @@ Documentation of the REST API.
 
 A list of json objects (filtered on server so unavilable datasets are not shown):
 
+This is the source for the content on the main landing page.
+
 ```javascript
 [
     {
