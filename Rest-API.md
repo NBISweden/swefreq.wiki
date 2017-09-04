@@ -75,7 +75,6 @@ This is the source for the content on the main landing page.
 
         version: {
             name: "...",
-            version_ts: "2017-08-23T12:00:00",
             description: "...",
             terms: "...",
             var_call_ref: "...",
@@ -109,7 +108,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 
     version: {
         name: "...",
-        ts: "2017-08-23T12:00:00",
+        available_from_ts: "2017-08-23T12:00:00",
         description: "...",
         terms: "...",
         var_call_ref: "...",
