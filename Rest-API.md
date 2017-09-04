@@ -82,7 +82,7 @@ This is the source for the content on the main landing page.
             available_from: "2017-08-23T12:00:00",
         },
 
-        has_logo: False,
+        has_image: False,
 
         is_admin: False,
         has_access: False,
@@ -115,7 +115,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
         var_call_ref: "...",
     },
 
-    has_logo: False,
+    has_image: False,
 
     is_admin: False,
     has_access: False,
