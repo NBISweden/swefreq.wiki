@@ -108,7 +108,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 
     version: {
         name: "...",
-        available_from_ts: "2017-08-23T12:00:00",
+        available_from: "2017-08-23T12:00:00",
         description: "...",
         terms: "...",
         var_call_ref: "...",
