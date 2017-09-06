@@ -8,6 +8,7 @@ Documentation of the REST API.
 - [/api/datasets](#apidatasets)
 - [/api/datasets/&lt;dataset&gt;](#apidatasetsdataset)
 - [/api/datasets/&lt;dataset&gt;/logo](#apidatasetsdatasetlogo)
+- [/api/datasets/&lt;dataset&gt;/files](#apidatasetsdatasetfiles)
 - [/api/datasets/&lt;dataset&gt;/users](#apidatasetsdatasetusers)
 - [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/request](#apidatasetsdatasetusersusersrequest)
 - [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/approve](#apidatasetsdatasetusersusersapprove)
@@ -149,6 +150,20 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 ## /api/datasets/&lt;dataset&gt;/logo
 
 Returns a binary stream representing the logo in the format of the Content-Type.
+
+## /api/datasets/&lt;dataset&gt;/files
+
+```javascript
+{
+    files: [
+        {
+           name: "...",
+           uri: "..."
+        },
+        ...
+    ],
+}
+```
 
 ## /api/datasets/&lt;dataset&gt;/users
 
