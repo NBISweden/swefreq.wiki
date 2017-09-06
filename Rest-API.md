@@ -75,7 +75,7 @@ This is the source for the content on the main landing page.
         dataset_size: 0,
 
         version: {
-            name: "...",
+            version: "...",
             description: "...",
             terms: "...",
             var_call_ref: "...",
@@ -108,7 +108,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
     dataset_size: 0,
 
     version: {
-        name: "...",
+        version: "...",
         available_from: "2017-08-23T12:00:00",
         description: "...",
         terms: "...",
@@ -119,14 +119,6 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 
     is_admin: False,
     has_access: False,
-
-    files: [
-        {
-           name: "...",
-           uri: "..."
-        },
-        ...
-    ],
 
     sample_set: {
         ethnicity: "...",
