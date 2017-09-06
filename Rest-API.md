@@ -8,6 +8,7 @@ Documentation of the REST API.
 - [/api/datasets](#apidatasets)
 - [/api/datasets/&lt;dataset&gt;](#apidatasetsdataset)
 - [/api/datasets/&lt;dataset&gt;/logo](#apidatasetsdatasetlogo)
+- [/api/datasets/&lt;dataset&gt;/sample_set](#apidatasetsdatasetsample_set)
 - [/api/datasets/&lt;dataset&gt;/files](#apidatasetsdatasetfiles)
 - [/api/datasets/&lt;dataset&gt;/users](#apidatasetsdatasetusers)
 - [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/request](#apidatasetsdatasetusersusersrequest)
@@ -119,7 +120,18 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 
     is_admin: False,
     has_access: False,
+}
+```
 
+## /api/datasets/&lt;dataset&gt;/logo
+
+Returns a binary stream representing the logo in the format of the Content-Type.
+
+
+## /api/datasets/&lt;dataset&gt;/sample_set
+
+```javascript
+{
     sample_set: {
         ethnicity: "...",
         collection: "...",
@@ -139,9 +151,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 }
 ```
 
-## /api/datasets/&lt;dataset&gt;/logo
 
-Returns a binary stream representing the logo in the format of the Content-Type.
 
 ## /api/datasets/&lt;dataset&gt;/files
 
