@@ -26,7 +26,9 @@ Documentation of the REST API.
 <dt>/api/countries<dd>A list of all countries on the planet.
 <dt>/api/datasets<dd>List datasets (should paginate by default)
 <dt>/api/datasets/&lt;dataset&gt;<dd>Detailed information on the current dataset. This one should also return information about the users access rights (unnecessary to add an extra API call for that).
-<dt>/api/datasets/&lt;dataset&gt;/logo<dd>The dataset logo (in image)
+<dt>/api/datasets/&lt;dataset&gt;/logo<dd>The dataset logo (an image)
+<dt>/api/datasets/&lt;dataset&gt;/files<dd>Downloadable files for the current dataset
+<dt>/api/datasets/&lt;dataset&gt;/sample_set<dd>Information about the underlying sample set and study
 <dt>/api/datasets/&lt;dataset&gt;/users<dd>Protected. List users for dataset
 <dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request<dd>Request access
 <dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve<dd>Protected. Approve user
