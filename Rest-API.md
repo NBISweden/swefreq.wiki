@@ -9,9 +9,9 @@ Documentation of the REST API.
 - [/api/datasets/&lt;dataset&gt;](#apidatasetsdataset)
 - [/api/datasets/&lt;dataset&gt;/logo](#apidatasetsdatasetlogo)
 - [/api/datasets/&lt;dataset&gt;/users](#apidatasetsdatasetusers)
-- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request](#apidatasetsdatasetusersusersrequest)
-- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve](#apidatasetsdatasetusersusersapprove)
-- [/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke](#apidatasetsdatasetusersusersrevoke)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/request](#apidatasetsdatasetusersusersrequest)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/approve](#apidatasetsdatasetusersusersapprove)
+- [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/revoke](#apidatasetsdatasetusersusersrevoke)
 - [/api/datasets/&lt;dataset&gt;/versions](#apidatasetsdatasetversions)
 - [/api/datasets/&lt;dataset&gt;/versions/&lt;version&gt;](#apidatasetsdatasetversionsversion)
 - [/api/beacon/info](#apibeaconinfo)
@@ -167,7 +167,7 @@ Returns a binary stream representing the logo in the format of the Content-Type.
 ]
 ```
 
-## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request
+## /api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/request
 
 POST with the following:
 ```javascript
@@ -182,7 +182,7 @@ POST with the following:
 
 Return value is either a 200 or a 400 HTTP status depending on success/failure of the action.
 
-## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/approve
+## /api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/approve
 
 POST (can this be empty, it's the same information as in the URL)
 
@@ -193,7 +193,7 @@ POST (can this be empty, it's the same information as in the URL)
 }
 ```
 
-## /api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/revoke
+## /api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/revoke
 
 POST
 
