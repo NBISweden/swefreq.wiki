@@ -24,8 +24,8 @@ Documentation of the REST API.
 <dl>
 <dt>/api/users/me<dd>Information about the current user
 <dt>/api/countries<dd>A list of all countries on the planet.
-<dt>/api/datasets<dd>List datasets (should paginate by default)
-<dt>/api/datasets/&lt;dataset&gt;<dd>Detailed information on the current dataset. This one should also return information about the users access rights (unnecessary to add an extra API call for that).
+<dt>/api/datasets<dd>List datasets with information about them (should paginate by default)
+<dt>/api/datasets/&lt;dataset&gt;<dd>Information on one dataset.
 <dt>/api/datasets/&lt;dataset&gt;/logo<dd>The dataset logo (an image)
 <dt>/api/datasets/&lt;dataset&gt;/files<dd>Downloadable files for the current dataset
 <dt>/api/datasets/&lt;dataset&gt;/sample_set<dd>Information about the underlying sample set and study
