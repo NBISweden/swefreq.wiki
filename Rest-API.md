@@ -89,6 +89,7 @@ This is the source for the content on the main landing page.
 
         is_admin: False,
         has_access: False,
+        has_requested_access: False,
     },
     ...
 ]
@@ -122,6 +123,7 @@ This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `use
 
     is_admin: False,
     has_access: False,
+    has_requested_access: False,
 }
 ```
 
