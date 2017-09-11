@@ -97,9 +97,11 @@ This is the source for the content on the main landing page.
 ]
 ```
 
-This is a big join over the `dataset`, `dataset_version`, `dataset_access`, `user` and `dataset_logo` tables. It's possible to also include study information on the main page, but then we're joining 2 more tables.
+This is a big join over the `dataset`, `dataset_current_version`, `dataset_access`, `user` and `dataset_logo` tables. It's possible to also include study information on the main page, but then we're joining 2 more tables.
 
 ## /api/datasets/&lt;dataset&gt;
+
+Current version only
 
 ```javascript
 {
@@ -181,6 +183,8 @@ Returns a binary stream representing the logo in the format of the Content-Type.
 
 ## /api/datasets/&lt;dataset&gt;/create_linkhash
 
+POST
+
 ```
 {
     hash: "...",
@@ -226,7 +230,7 @@ Return value is either a 200 or a 400 HTTP status depending on success/failure o
 
 ## /api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/approve
 
-POST (can this be empty, it's the same information as in the URL)
+POST
 
 ```javascript
 {
