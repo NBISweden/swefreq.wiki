@@ -1,3 +1,10 @@
+## Sprint 10
+* Beacon for each dataset
+* Remodel dataset metadata (Sample set cardinality, Sample Collection, ...)
+* New layout to Production server
+
+Sprint review **26 September, 14:30 - E10:3314**
+
 ## Sprint 9
 * Make a dataset page template
 * Finalize rebuild of the swefreq start page
