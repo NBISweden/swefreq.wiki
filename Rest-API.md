@@ -10,6 +10,7 @@ Documentation of the REST API.
 - [/api/datasets/&lt;dataset&gt;/logo](#apidatasetsdatasetlogo)
 - [/api/datasets/&lt;dataset&gt;/sample_set](#apidatasetsdatasetsample_set)
 - [/api/datasets/&lt;dataset&gt;/files](#apidatasetsdatasetfiles)
+- [/api/datasets/&lt;dataset&gt;/create_linkhash](#apidatasetsdatasetcreate_linkhash)
 - [/api/datasets/&lt;dataset&gt;/users](#apidatasetsdatasetusers)
 - [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/request](#apidatasetsdatasetusersusersrequest)
 - [/api/datasets/&lt;dataset&gt;/users/&lt;user&gt;/approve](#apidatasetsdatasetusersusersapprove)
@@ -28,6 +29,7 @@ Documentation of the REST API.
 <dt>/api/datasets/&lt;dataset&gt;<dd>Information on one dataset.
 <dt>/api/datasets/&lt;dataset&gt;/logo<dd>The dataset logo (an image)
 <dt>/api/datasets/&lt;dataset&gt;/files<dd>Downloadable files for the current dataset
+<dt>/api/datasets/&lt;dataset&gt;/create_linkhash<dd>Create linkhash
 <dt>/api/datasets/&lt;dataset&gt;/sample_set<dd>Information about the underlying sample set and study
 <dt>/api/datasets/&lt;dataset&gt;/users<dd>Protected. List users for dataset
 <dt>/api/datasets/&lt;dataset&gt;/users/&lt;users&gt;/request<dd>Request access
@@ -164,10 +166,29 @@ Returns a binary stream representing the logo in the format of the Content-Type.
     files: [
         {
            name: "...",
-           uri: "..."
+           uri: "...",
+           hashes: [
+               {
+                   hash: "...",
+                   uri: "..."
+               }
+           ]
         },
         ...
     ],
+}
+```
+
+## /api/datasets/&lt;dataset&gt;/create_linkhash
+
+```
+{
+    hash: "...",
+    uri: "...",
+    file: {
+           name: "...",
+           uri: "..."
+    },
 }
 ```
 
