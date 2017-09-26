@@ -1,9 +1,9 @@
 ## Sprint 11
 * ELIXIR AAI support - design process, also handling old Google ID logins (_US01:03 - Clear interface, US04 - Data access control_)
-* Dataset version interface
+* Dataset version interface (_US05 - Download whole datasets_)
 * Test adding a new dataset
-  * Load to genome browser
-  * Scripts for metadata
+  * Load to genome browser (_US06 - Browse datasets_)
+  * Scripts for metadata (_US02 - Describe a dataset_) 
   * Document process
 
 Sprint review **10 October, 14:00 - E10:3102**
