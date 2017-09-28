@@ -256,7 +256,7 @@ POST
 [
     {
         name: "...",
-        version_ts: "2017-08-23T12:00:00",
+        available_from: "2017-08-23",
     },
 ]
 ```
