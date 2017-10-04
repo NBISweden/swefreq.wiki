@@ -1,3 +1,5 @@
+## Terms of Service
+
 The SweFreq service is provided to the community by SciLifeLab and NBIS, and is hosted by Uppsala University as the legal entity (the **Service provider**).
 
 The SweFreq service makes available data by the community who remain the data owners.
@@ -6,5 +8,23 @@ The Service provider itself places no additional restrictions on the use or redi
 
 The Service provider does not guarantee the accuracy of any provided data, generated database, software or online service nor the suitability of databases, software and online services for any purpose.
 
-[_**Is this relevant??**_]
+[_**Is this relevant??**_]  
 The original data may be subject to rights claimed by third parties, including but not limited to, patent, copyright, other intellectual property rights, biodiversity-related access and benefit-sharing rights. It is the responsibility of users of EMBL-EBI services to ensure that their exploitation of the data does not infringe any of the rights of such third parties.
+
+Users of The SweFreq service agree not to attempt to use any computers, files or networks of the Service provider apart from through the service interfaces provided.
+
+The Service provider will make all reasonable effort to maintain continuity of these online services and provide adequate warning of any changes or discontinuities. However, The Service provider accepts no responsibility for the consequences of any temporary or permanent discontinuity in service.
+
+Any attempt to use The SweFreq service to a level that prevents, or looks likely to prevent, The Service provider providing services to others, will result in the use being blocked. The Service provider will attempt to contact the user to discuss their needs and how (and if) these can be met from other sources.
+
+Software that can be run from the The SweFreq service may be used by any individual for any purpose unless specific exceptions are stated on the web page. Any datasets from The SweFreq service made available for download will have its own individual license agreement.
+
+The Service provider does not accept responsibility for the consequences of any breach of the confidentiality of EMBL-EBI site by third parties.
+
+The Service provider reserves the right to update these Terms of Service at any time. When alterations are inevitable, we will attempt to give reasonable notice of any changes by placing a notice on our website, but you may wish to check each time you use the website. The date of the most recent revision will appear on this page. If you do not agree to these changes, please do not continue to use our online services. -We will also make available an archived copy of the previous Terms of Use for comparison.-
+
+Any questions or comments concerning these Terms of Use can be addressed to:
+```
+NN ??
+...
+```
