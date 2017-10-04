@@ -2,7 +2,7 @@
 
 _2017-10-04_
 
-The SweFreq service is provided to the community by SciLifeLab and NBIS, and is hosted by Uppsala University as the legal entity (the **Service provider**).
+The SweFreq service is provided to the community by [SciLifeLab](https://www.scilifelab.se) and [NBIS](https://nbis.se), and is hosted by [Uppsala University](https://www.uu.se) as the legal entity (the **Service provider**).
 
 The SweFreq service makes available data by the community who remain the data owners.
 
