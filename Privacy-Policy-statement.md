@@ -1,24 +1,26 @@
-# Name of the service
+## Name of the service
 
 SweFreq
 
-# Description of the service
+## Description of the service
 
 A service for sharing human genome variation frequency datasets.
 
-# Data controller and a contact person
+## Data controller and a contact person
 
+```
 Johan Rung
 SciLifeLab Data Centre
 Uppsala University
 ...
 http://www.scilifelab.se/data
+```
 
-Jurisdiction
+## Jurisdiction
 
 SE - Sweden
 
-Personal data processed
+## Personal data processed
 
 A. Following information is fetched from your home organisation every time you log in to the service: **<= CHECK!**
 
