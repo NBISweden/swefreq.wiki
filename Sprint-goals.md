@@ -1,6 +1,6 @@
 ## Sprint 12
-* Refactor angular and backend architecture
-* Schema changes for logging
+* Refactor angular and backend architecture (_US01:03 - Clear interface_)
+* Schema changes for logging (_US08 - Dataset statistics_)
 * Test adding a new dataset (_US01:02 - Add dataset_)
   * Load to genome browser (_US06 - Browse datasets_)
   * Scripts for metadata (_US02 - Describe a dataset_) 
