@@ -8,7 +8,7 @@
 * ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
 
 Sprint review **23 October, 15:00 - E10:2314**  
-_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room and add your name below. Pincode: 8800;
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
 _SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
 
 ## Sprint 11
