@@ -1,3 +1,14 @@
+## Sprint 12
+* Refactor angular and backend architecture
+* Schema changes for logging
+* Test adding a new dataset (_US01:02 - Add dataset_)
+  * Load to genome browser (_US06 - Browse datasets_)
+  * Scripts for metadata (_US02 - Describe a dataset_) 
+  * Document process
+* ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
+
+Sprint review **23 October, 15:00 - E10:**
+
 ## Sprint 11
 * ELIXIR AAI support - design process, also handling old Google ID logins (_US01:03 - Clear interface, US04 - Data access control_)
 * Dataset version interface (_US05 - Download whole datasets_)
