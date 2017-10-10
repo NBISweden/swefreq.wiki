@@ -1,5 +1,5 @@
 ## Sprint 12
-* Refactor angular and backend architecture (_US01:03 - Clear interface_)
+* Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
 * Schema changes for logging (_US08 - Dataset statistics_)
 * Test adding a new dataset (_US01:02 - Add dataset_)
   * Load to genome browser (_US06 - Browse datasets_)
