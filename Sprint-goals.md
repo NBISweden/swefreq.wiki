@@ -1,3 +1,17 @@
+## Sprint 13
+* Temporary links to datasets ()
+* Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
+* Adding a new dataset (_US01:02 - Add dataset_)
+  * Load to genome browser (_US06 - Browse datasets_)
+  * Scripts for metadata (_US02 - Describe a dataset_) 
+  * Document process
+* ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
+
+Sprint review **6 November, 15:00 - E10:**  
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
+_SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
+
+
 ## Sprint 12
 * Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
 * Schema changes for logging (_US08 - Dataset statistics_)
