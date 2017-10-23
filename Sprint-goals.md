@@ -6,7 +6,7 @@
   * Scripts for metadata (_US02 - Describe a dataset_) 
   * Document process
 * ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
-* Investigate possibility to get Swedish ExAC data into SweFreq
+* Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
 
 Sprint review **6 November, 15:00 - E10:3314**  
 _Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
