@@ -8,7 +8,7 @@
 * Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
 
 Sprint review **22 November, 14:00 - E10:2309**  
-_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab2** as conference room. Pincode: **8800**;  
 _SIP/H323_: connect to **SciLifeLab2@vconf.kth.se** 
 
 ## Sprint 13
