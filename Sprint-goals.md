@@ -2,6 +2,19 @@
 * Temporary links to datasets (_US01 - Share a dataset, US05 - Download whole dataset_)
 * Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
 * Adding a new dataset (_US01:02 - Add dataset_)
+  * Scripts for metadata i SweFreq (_US02 - Describe a dataset_) 
+  * Document process
+* ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
+* Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
+
+Sprint review **22 November, 14:00 - E10:2309**  
+_Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
+_SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
+
+## Sprint 13
+* Temporary links to datasets (_US01 - Share a dataset, US05 - Download whole dataset_)
+* Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
+* Adding a new dataset (_US01:02 - Add dataset_)
   * Load to genome browser (_US06 - Browse datasets_)
   * Scripts for metadata (_US02 - Describe a dataset_) 
   * Document process
