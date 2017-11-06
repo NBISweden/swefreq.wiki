@@ -9,7 +9,7 @@
 
 Sprint review **22 November, 14:00 - E10:2309**  
 _Web browser_: https://vconf.kth.se/. Set **SciLifeLab** as conference room. Pincode: **8800**;  
-_SIP/H323_: connect to **SciLifeLab@vconf.kth.se** 
+_SIP/H323_: connect to **SciLifeLab2@vconf.kth.se** 
 
 ## Sprint 13
 * Temporary links to datasets (_US01 - Share a dataset, US05 - Download whole dataset_)
