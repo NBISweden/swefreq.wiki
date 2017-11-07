@@ -5,7 +5,7 @@
   * [#241](https://github.com/NBISweden/swefreq/issues/241) Scripts for metadata in SweFreq  (_US02 - Describe a dataset_) 
   * Document process
 * [#306](https://github.com/NBISweden/swefreq/issues/306) ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
-* Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
+* [#352](https://github.com/NBISweden/swefreq/issues/352) Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
 
 Sprint review **22 November, 14:00 - E10:2309**  
 _Web browser_: https://vconf.kth.se/. Set **SciLifeLab2** as conference room. Pincode: **8800**;  
