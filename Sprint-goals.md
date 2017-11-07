@@ -1,10 +1,10 @@
 ## Sprint 14
-* Temporary links to datasets (_US01 - Share a dataset, US05 - Download whole dataset_)
-* Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
+* [#30](https://github.com/NBISweden/swefreq/issues/30) Temporary links to datasets (_US01 - Share a dataset, US05 - Download whole dataset_)
+* [#345](https://github.com/NBISweden/swefreq/issues/345) Refactor angular and backend architecture (_US01 - Share a dataset, US05 - Download whole dataset_)
 * Adding a new dataset (_US01:02 - Add dataset_)
-  * Scripts for metadata i SweFreq (_US02 - Describe a dataset_) 
+  * [#241](https://github.com/NBISweden/swefreq/issues/241) Scripts for metadata in SweFreq  (_US02 - Describe a dataset_) 
   * Document process
-* ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
+* [#306](https://github.com/NBISweden/swefreq/issues/306) ELIXIR AAI support design - _dependent on response from ELIXIR_ (_US01:03 - Clear interface, US04 - Data access control_)
 * Investigate possibility to get Swedish ExAC data into SweFreq (_US01 - Share a dataset_)
 
 Sprint review **22 November, 14:00 - E10:2309**  
