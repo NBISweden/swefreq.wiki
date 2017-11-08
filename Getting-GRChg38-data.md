@@ -20,7 +20,7 @@ I have prepared the following data in the `andkaha` container (which is the cont
 
 ## dbNSFP v3.5a GRCh38 (.p2?)
 
-This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to get 26MB file (sigh).
+This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
 
     curl -O ftp://dbnsfp:dbnsfp@dbnsfp.softgenetics.com/dbNSFPv3.5a.zip
     unzip dbNSFPv3.5a.zip dbNSFP3.5_gene
