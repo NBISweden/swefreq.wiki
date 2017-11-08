@@ -27,3 +27,13 @@ It is assumed that the dataset comes in two parts:
 2. A set of one or several coverage data files, also with Tabix index files.
 
 The VCF file should be accessible as `exac_data/variations.vcf.gz` (and `exac_data/variations.vcf.gz.tbi`) from the `swefreq-browser` directory, and the coverage data should be located in the subdirectory `exac_data/coverage` and be matched by `Panel.*.coverage.txt.gz`.
+
+The following supporting dataset files should also be accessible in the `exac_data` directory:
+
+* `canonical_transcripts.txt.gz`
+* `dbNSFP_gene.gz`
+* `dbSNP.txt.bgz` and `dbSNP.txt.bgz.tbi`
+* `gencode.gtf.gz`
+* `omim_info.txt.gz` (unsure how this is used)
+
+For further information about getting and preparing these datasets, see https://github.com/NBISweden/swefreq/wiki/Getting-and-preparing-supporting-datasets
