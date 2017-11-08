@@ -2,7 +2,7 @@
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
 
-I have prepared the following data in the `andkaha` container (which is the container from which I'm planning to do data loading):
+I have prepared the following data in a private user account in the `andkaha` container (which is the container from which I'm planning to do data loading):
 
 ## GENCODE v27 GRCh38.p10
 
