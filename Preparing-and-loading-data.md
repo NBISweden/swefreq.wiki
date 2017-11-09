@@ -1,6 +1,6 @@
-# Uploading data into the MongoDB database
+# Introduction
 
-This document echoes much of the ExAC browser's `README.md`, but has local modifications.
+Some of this document echoes the ExAC browser's `README.md`, but has local modifications.
 
 The data will be loaded into MongoDB instance on `swefreq-db` from the command line. The process is not automated due to its tendency to sometimes die half-way.
 
@@ -28,6 +28,8 @@ It is assumed that the dataset comes in two parts:
 
 The VCF file should be accessible as `exac_data/variations.vcf.gz` (and `exac_data/variations.vcf.gz.tbi`) from the `swefreq-browser` directory, and the coverage data should be located in the subdirectory `exac_data/coverage` and be matched by `Panel.*.coverage.txt.gz`.
 
+### Supporting data
+
 The following supporting dataset files should also be accessible in the `exac_data` directory:
 
 * `canonical_transcripts.txt.gz`
@@ -37,3 +39,34 @@ The following supporting dataset files should also be accessible in the `exac_da
 * `omim_info.txt.gz` (unsure how this is used)
 
 For further information about getting and preparing these datasets, see https://github.com/NBISweden/swefreq/wiki/Getting-and-preparing-supporting-datasets
+
+## Loading data
+
+To actually load the data, first activate the Python virtual environment:
+
+    source exac_env/bin/activate
+
+Then set the `FLASK_PORT` environment variable:
+
+    export FLASK_PORT=80nn
+
+Then load the supporting datasets:
+
+    python manage.py load_dbsnp_file
+    python manage.py load_gene_models
+
+... and the VCF file with coverage:
+
+    python manage.py load_variants_file
+    python manage.py load_base_coverage
+
+Then precalculate some statistics and cache:
+
+    python manage.py precalculate_metrics
+    python manage.py create_cache
+
+## Starting the browser
+
+The browser needs to be started using
+
+    python exac.py -p "$FLASK_PORT"
