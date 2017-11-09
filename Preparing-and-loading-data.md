@@ -69,4 +69,4 @@ Then precalculate some statistics and cache:
 
 The browser needs to be started using
 
-    python exac.py -p "$FLASK_PORT"
+    python exac.py --host=0.0.0.0 --port="$FLASK_PORT"
