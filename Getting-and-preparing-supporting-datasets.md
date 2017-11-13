@@ -7,6 +7,18 @@
     curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/GRCh37_mapping/gencode.v27lift37.annotation.gtf.gz
     ln -sf gencode.v27lift37.annotation.gtf.gz gencode.gtf.gz
 
+### dbSNP b150 GRCh37.p13
+
+    curl -O ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606_b150_GRCh37p13/database/data/organism_data/b150_SNPChrPosOnRef_105.bcp.gz
+
+    zcat b150_SNPChrPosOnRef_105.bcp.gz | mawk 'length($3) > 0 { gsub(/ +/, "\t"); print }' |
+    sort --parallel=8 -S 256M -k2,2 -k3,3n | bgzip -c >dbSNP_b150.txt.bgz
+
+    tabix -s 2 -b 3 -e 3 dbSNP_b150.txt.bgz
+
+    ln -sf dbSNP_b150.txt.bgz dbSNP.txt.bgz
+    ln -sf dbSNP_b150.txt.bgz.tbi dbSNP.txt.bgz.tbi
+
 ## GRChg38 datasets
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
@@ -19,6 +31,7 @@ I have prepared the following data in a private user account in the `andkaha` co
     ln -sf gencode.v27.annotation.gtf.gz gencode.gtf.gz
 
 ### dbSNP b150 GRCh38.p7
+
     curl -O ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606_b150_GRCh38p7/database/data/organism_data/b150_SNPChrPosOnRef_108.bcp.gz
 
     zcat b150_SNPChrPosOnRef_108.bcp.gz | mawk 'length($3) > 0 { gsub(/ +/, "\t"); print }' |
