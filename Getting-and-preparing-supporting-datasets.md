@@ -11,12 +11,14 @@ I have prepared the following data in a private user account in the `andkaha` co
 
 ## dbSNP b150 GRCh38.p7
     curl -O ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606_b150_GRCh38p7/database/data/organism_data/b150_SNPChrPosOnRef_108.bcp.gz
-    ln -sf b150_SNPChrPosOnRef_108.bcp.gz dbSNP.bcp.gz
 
-    zcat dbSNP.bcp.gz | mawk 'length($3) > 0 { gsub(/ +/, "\t"); print }' |
-    sort --parallel=8 -S 256M -k2,2 -k3,3n | bgzip -c >dbSNP.txt.bgz
+    zcat b150_SNPChrPosOnRef_108.bcp.gz | mawk 'length($3) > 0 { gsub(/ +/, "\t"); print }' |
+    sort --parallel=8 -S 256M -k2,2 -k3,3n | bgzip -c >dbSNP_b150.txt.bgz
 
-    tabix -s 2 -b 3 -e 3 dbSNP.txt.bgz
+    tabix -s 2 -b 3 -e 3 dbSNP_b150.txt.bgz
+
+    ln -sf dbSNP_b150.txt.bgz dbSNP.txt.bgz
+    ln -sf dbSNP_b150.txt.bgz.tbi dbSNP.txt.bgz.tbi
 
 ## dbNSFP v3.5a GRCh38 (.p2?)
 
