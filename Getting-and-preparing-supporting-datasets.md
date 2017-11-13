@@ -1,4 +1,4 @@
-# Getting the needed datasets for the SweFreq browser
+# Getting the needed datasets for the SweFreq browser: GRChg37 and GRChg38
 
 ## GRChg38 datasets
 
