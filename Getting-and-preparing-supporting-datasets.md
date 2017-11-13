@@ -19,6 +19,15 @@
     ln -sf dbSNP_b150.txt.bgz dbSNP.txt.bgz
     ln -sf dbSNP_b150.txt.bgz.tbi dbSNP.txt.bgz.tbi
 
+### dbNSFP v2.9.3 GRCh37
+
+This is a 13.4 GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
+
+    curl -O ftp://dbnsfp:dbnsfp@dbnsfp.softgenetics.com/dbNSFPv2.9.3.zip
+    unzip dbNSFPv3.5a.zip dbNSFP3.5_gene
+    gzip -9 dbNSFP3.5_gene
+    ln -sf dbNSFP3.5_gene.gz dbNSFP_gene.gz
+
 ## GRChg38 datasets
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
@@ -44,7 +53,7 @@ I have prepared the following data in a private user account in the `andkaha` co
 
 ### dbNSFP v3.5a GRCh38 (.p2?)
 
-This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
+This is a 16.1 GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
 
     curl -O ftp://dbnsfp:dbnsfp@dbnsfp.softgenetics.com/dbNSFPv3.5a.zip
     unzip dbNSFPv3.5a.zip dbNSFP3.5_gene
