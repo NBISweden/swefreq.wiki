@@ -1,12 +1,19 @@
 # Getting the needed datasets for the SweFreq browser: GRChg37 and GRChg38
 
+## GRChg37 datasets
+
+### GENCODE v27 GRChg37 (liftover from GRChg38.p10)
+
+    curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/GRCh37_mapping/gencode.v27lift37.annotation.gtf.gz
+    ln -sf gencode.v27lift37.annotation.gtf.gz gencode.gtf.gz
+
 ## GRChg38 datasets
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
 
 I have prepared the following data in a private user account in the `andkaha` container (which is the container from which I'm planning to do data loading):
 
-### GENCODE v27 GRCh38.p10
+### GENCODE v27 GRChg38.p10
 
     curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/gencode.v27.annotation.gtf.gz
     ln -sf gencode.v27.annotation.gtf.gz gencode.gtf.gz
