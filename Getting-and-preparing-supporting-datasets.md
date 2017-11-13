@@ -1,15 +1,17 @@
-# Getting the needed GRChg38 datasets for the SweFreq browser
+# Getting the needed datasets for the SweFreq browser
+
+## GRChg38 datasets
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
 
 I have prepared the following data in a private user account in the `andkaha` container (which is the container from which I'm planning to do data loading):
 
-## GENCODE v27 GRCh38.p10
+### GENCODE v27 GRCh38.p10
 
     curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/gencode.v27.annotation.gtf.gz
     ln -sf gencode.v27.annotation.gtf.gz gencode.gtf.gz
 
-## dbSNP b150 GRCh38.p7
+### dbSNP b150 GRCh38.p7
     curl -O ftp://ftp.ncbi.nlm.nih.gov/snp/organisms/human_9606_b150_GRCh38p7/database/data/organism_data/b150_SNPChrPosOnRef_108.bcp.gz
 
     zcat b150_SNPChrPosOnRef_108.bcp.gz | mawk 'length($3) > 0 { gsub(/ +/, "\t"); print }' |
@@ -20,7 +22,7 @@ I have prepared the following data in a private user account in the `andkaha` co
     ln -sf dbSNP_b150.txt.bgz dbSNP.txt.bgz
     ln -sf dbSNP_b150.txt.bgz.tbi dbSNP.txt.bgz.tbi
 
-## dbNSFP v3.5a GRCh38 (.p2?)
+### dbNSFP v3.5a GRCh38 (.p2?)
 
 This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
 
@@ -29,7 +31,7 @@ This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to
     gzip -9 dbNSFP3.5_gene
     ln -sf dbNSFP3.5_gene.gz dbNSFP_gene.gz
 
-## Ensembl canonical transcripts (Ensembl 90, GRCh38.p10)
+### Ensembl canonical transcripts (Ensembl 90, GRCh38.p10)
 
     mysql -BN -h ensembldb.ensembl.org -u anonymous -D homo_sapiens_core_90_38 \
         -e 'SELECT g.stable_id, t.stable_id FROM gene g JOIN transcript t
@@ -38,6 +40,6 @@ This is a 16GB Zip-file that is _really_ slow to download. Out of it, we need to
 
     ln -sf canonical_transcript_ensembl_90_GRCh38.gz canonical_transcripts.txt.gz
 
-## OMIM
+### OMIM
 
-Using old dataset.  Update requires registration.
+Using old dataset (still GRChg37?).  Update requires registration.
