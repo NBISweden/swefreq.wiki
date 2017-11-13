@@ -24,9 +24,9 @@
 This is a 13.4 GB Zip-file that is _really_ slow to download. Out of it, we need to get a single 26MB file (sigh).
 
     curl -O ftp://dbnsfp:dbnsfp@dbnsfp.softgenetics.com/dbNSFPv2.9.3.zip
-    unzip dbNSFPv3.5a.zip dbNSFP3.5_gene
-    gzip -9 dbNSFP3.5_gene
-    ln -sf dbNSFP3.5_gene.gz dbNSFP_gene.gz
+    unzip dbNSFPv2.9.3.zip dbNSFP2.9.3_gene
+    gzip -9 dbNSFP2.9.3_gene
+    ln -sf dbNSFP2.9.3_gene.gz dbNSFP_gene.gz
 
 ## GRChg38 datasets
 
