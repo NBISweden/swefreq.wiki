@@ -26,7 +26,7 @@ It is assumed that the dataset comes in two parts:
 1. A VCF file containing the variations, together with a corresponding Tabix index file.
 2. A set of one or several coverage data files, also with Tabix index files.
 
-The VCF file should be accessible as `exac_data/variations.vcf.gz` (and `exac_data/variations.vcf.gz.tbi`) from the `swefreq-browser` directory, and the coverage data should be located in the subdirectory `exac_data/coverage` and be matched by `Panel.*.coverage.txt.gz`.
+The VCF file should be accessible as `exac_data/variations.vcf.gz` (and `exac_data/variations.vcf.gz.tbi`) from the `swefreq-browser` directory, and the coverage data should be located in the subdirectory `exac_data/coverage` and be matched by `Panel.*.coverage.txt.gz`. Using symbolic links works well.
 
 ### Supporting data
 
