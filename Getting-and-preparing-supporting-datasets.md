@@ -28,6 +28,19 @@ This is a 13.4 GB Zip-file that is _really_ slow to download. Out of it, we need
     gzip -9 dbNSFP2.9_gene
     ln -sf dbNSFP2.9_gene.gz dbNSFP_gene.gz
 
+### Ensembl canonical transcripts (Ensembl 75, GRCh37.p13)
+
+    mysql -BN -h ensembldb.ensembl.org -u anonymous -D homo_sapiens_core_75_37 \
+        -e 'SELECT g.stable_id, t.stable_id FROM gene g JOIN transcript t
+            ON (g.canonical_transcript_id = t.transcript_id)' |
+    sort | gzip -9c >canonical_transcripts_ensembl_75_GRCh37.gz
+
+    ln -sf canonical_transcript_ensembl_90_GRCh38.gz canonical_transcripts.txt.gz
+
+### OMIM
+
+Using old dataset (still GRChg37?).  Update requires registration.
+
 ## GRChg38 datasets
 
 The SweGen data is on GRChg37, but I'm assuming we will have datasets on the newer assembly at some point.
@@ -72,3 +85,42 @@ This is a 16.1 GB Zip-file that is _really_ slow to download. Out of it, we need
 ### OMIM
 
 Using old dataset (still GRChg37?).  Update requires registration.
+
+
+## Directory layout for supporting data:
+
+<pre>
+data-GRChg37
+├── canonical_transcripts.txt.gz -> real/canonical_transcripts_ensembl_75_GRCh37.gz
+├── dbNSFP_gene.gz -> real/dbNSFP2.9_gene.gz
+├── dbSNP.txt.bgz -> real/dbSNP_b150.txt.bgz
+├── dbSNP.txt.bgz.tbi -> real/dbSNP_b150.txt.bgz.tbi
+├── gencode.gtf.gz -> real/gencode.v27lift37.annotation.gtf.gz
+├── omim_info.txt.gz -> real/omim_info.txt.gz
+└── real
+    ├── b150_SNPChrPosOnRef_105.bcp.gz
+    ├── canonical_transcripts_ensembl_75_GRCh37.gz
+    ├── dbNSFP2.9_gene.gz
+    ├── dbNSFPv2.9.3.zip
+    ├── dbSNP_b150.txt.bgz
+    ├── dbSNP_b150.txt.bgz.tbi
+    ├── gencode.v27lift37.annotation.gtf.gz
+    └── omim_info.txt.gz
+data-GRChg38
+├── canonical_transcripts.txt.gz -> real/canonical_transcripts_ensembl_90_GRCh38.gz
+├── dbNSFP_gene.gz -> real/dbNSFP3.5_gene.gz
+├── dbSNP.txt.bgz -> real/dbSNP_b150.txt.bgz
+├── dbSNP.txt.bgz.tbi -> real/dbSNP_b150.txt.bgz.tbi
+├── gencode.gtf.gz -> real/gencode.v27.annotation.gtf.gz
+├── omim_info.txt.gz -> real/omim_info.txt.gz
+└── real
+    ├── b150_SNPChrPosOnRef_108.bcp.gz
+    ├── canonical_transcripts_ensembl_90_GRCh38.gz
+    ├── dbNSFP3.5_gene.gz
+    ├── dbNSFPv3.5a.zip
+    ├── dbSNP_b150.txt.bgz
+    ├── dbSNP_b150.txt.bgz.tbi
+    ├── gencode.v27.annotation.gtf.gz
+    └── omim_info.txt.gz
+
+</pre>
