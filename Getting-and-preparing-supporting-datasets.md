@@ -106,6 +106,7 @@ data-GRChg37
     ├── dbSNP_b150.txt.bgz.tbi
     ├── gencode.v27lift37.annotation.gtf.gz
     └── omim_info.txt.gz
+
 data-GRChg38
 ├── canonical_transcripts.txt.gz -> real/canonical_transcripts_ensembl_90_GRCh38.gz
 ├── dbNSFP_gene.gz -> real/dbNSFP3.5_gene.gz
@@ -122,5 +123,4 @@ data-GRChg38
     ├── dbSNP_b150.txt.bgz.tbi
     ├── gencode.v27.annotation.gtf.gz
     └── omim_info.txt.gz
-
 </pre>
