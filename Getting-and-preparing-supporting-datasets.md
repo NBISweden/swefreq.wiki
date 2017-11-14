@@ -87,7 +87,7 @@ This is a 16.1 GB Zip-file that is _really_ slow to download. Out of it, we need
 Using old dataset (still GRChg37?).  Update requires registration.
 
 
-## Directory layout for supporting data:
+## Directory layout for supporting data
 
 <pre>
 data-GRChg37
