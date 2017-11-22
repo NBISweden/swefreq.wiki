@@ -2,9 +2,9 @@
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#241](https://github.com/NBISweden/swefreq/issues/241) Scripts for metadata in SweFreq  (_US02 - Describe a dataset_) 
     * Document process
-  * [#369] Set up sftp inbox
+  * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
   * Add new dataset(s) - _dependent on sftp inbox_
-  * [#384] Investigate possibility to avoid loading reference datasets more than once in Browser
+  * [#384](https://github.com/NBISweden/swefreq/issues/384) Investigate possibility to avoid loading reference datasets more than once in Browser
 * [#306](https://github.com/NBISweden/swefreq/issues/306) Use ELIXIR AAI instead of Google (_US01:03 - Clear interface, US04 - Data access control_)
 
 Sprint review **6 December, 15:00 - E10:2314**  
