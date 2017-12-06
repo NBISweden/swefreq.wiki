@@ -7,7 +7,7 @@
   * [#384](https://github.com/NBISweden/swefreq/issues/384) Investigate possibility to avoid loading reference datasets more than once in Browser
 * [#306](https://github.com/NBISweden/swefreq/issues/306) Use ELIXIR AAI instead of Google (_US01:03 - Clear interface, US04 - Data access control_)
 
-Sprint review **6 December, 15:00 - E10:2314**  
+Sprint review **6 December, 15:30 - E10:2314**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/103790390_
 
 ## Sprint 14
