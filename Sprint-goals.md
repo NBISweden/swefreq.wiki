@@ -1,3 +1,14 @@
+## Sprint 16
+* Adding a new dataset (_US01:02 - Add dataset_)
+  * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
+  * Add new dataset(s) - _dependent on receiving files_
+  * [#393](https://github.com/NBISweden/swefreq/issues/393) Implement using only one copy of reference datasets in Browse
+* [#306](https://github.com/NBISweden/swefreq/issues/306) Use ELIXIR AAI instead of Google (_US01:03 - Clear interface, US04 - Data access control_)
+* Test checklist for Browser
+
+Sprint review **15 January, 15:30 - E10:2314**  
+_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/103790390_
+
 ## Sprint 15
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#241](https://github.com/NBISweden/swefreq/issues/241) Scripts for metadata in SweFreq  (_US02 - Describe a dataset_) 
