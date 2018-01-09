@@ -1,6 +1,11 @@
 # Swefreq wiki
 
 ## Swefreq NG project
+
+### Site instances
+* [Production site](https://swefreq.nbis.se/)
+* [Dev site](https://swefreq-dev.nbis.se/)
+
 ### Background & Admin
 * Project [2-page brief](https://docs.google.com/document/d/1x04XK_hGfHkH433W47KdZfdRWXTZjpTGeb512FY5YLI/edit?pli=1#)
 * [Gdrive folder](https://bit.ly/swefreqng)
