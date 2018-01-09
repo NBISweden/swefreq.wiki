@@ -7,7 +7,7 @@
 * [#394](https://github.com/NBISweden/swefreq/issues/394)Test checklist for Browser (_US01:03 - Clear interface, US04 - Data access control_)
 
 Sprint review **15 January, 15:30 - E10:2314**  
-_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/103790390_
+_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
 
 ## Sprint 15
 * Adding a new dataset (_US01:02 - Add dataset_)
