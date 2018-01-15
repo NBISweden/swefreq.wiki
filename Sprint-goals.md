@@ -4,7 +4,8 @@
   * Add new dataset(s) - _dependent on receiving files_
   * [#393](https://github.com/NBISweden/swefreq/issues/393) Implement using only one copy of reference datasets in Browse
 * User interface for converting Google login users to ELIXIR ID.
-* [#394](https://github.com/NBISweden/swefreq/issues/394)Test checklist for Browser (_US01:03 - Clear interface, US04 - Data access control_)
+* Investigate support for GRChg38 datasets - Browser etc
+* Exclude estimated allele frequencies from SweGen dataset => new release
 
 Sprint review **25 January, 13:00 - E10:**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
