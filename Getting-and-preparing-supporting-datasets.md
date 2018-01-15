@@ -7,6 +7,7 @@
     curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/GRCh37_mapping/gencode.v27lift37.annotation.gtf.gz
 
 Remove the `GL` chromosomes (all lines except the ones starting with `#` (comments) or `chr`):
+
     zgrep -E '^(#|chr)' gencode.v27lift37.annotation.gtf.gz |
     gzip -c >gencode.v27lift37.annotation-filtered.gtf.gz
 
