@@ -2,7 +2,7 @@
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
   * Add new dataset(s) - _dependent on receiving files_
-  * [#393](https://github.com/NBISweden/swefreq/issues/393) Implement using only one copy of reference datasets in Browse
+  * [#393](https://github.com/NBISweden/swefreq/issues/393) Implement using only one copy of reference datasets in Browser
 * User interface for converting Google login users to ELIXIR ID.
 * Investigate support for GRChg38 datasets - Browser etc
 * Exclude estimated allele frequencies from SweGen dataset => new release
