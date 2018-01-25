@@ -8,7 +8,7 @@
 * New browser release not showing allele freq's
 * _Re-prioritise user stories_
 
-Sprint review **9 February, 10:00 - E10:**  
+Sprint review **9 February, 10:00 - E10:3314**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
 
 ## Sprint 17
