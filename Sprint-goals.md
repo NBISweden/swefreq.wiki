@@ -1,3 +1,16 @@
+## Sprint 18
+* Adding a new dataset (_US01:02 - Add dataset_)
+  * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
+  * UI for inbox credentials
+  * Add new dataset(s) - _dependent on receiving files_
+* User interface for converting Google login users to ELIXIR ID.
+* Exclude estimated allele frequencies from SweGen dataset => new dataset release
+* New browser release not showing allele freq's
+* _Re-prioritise user stories_
+
+Sprint review **9 February, 10:00 - E10:**  
+_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
+
 ## Sprint 17
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
