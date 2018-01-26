@@ -2,16 +2,16 @@
 
 ## GRChg37 datasets
 
-### GENCODE v27 GRChg37 (liftover from GRChg38.p10)
+### GENCODE v19 GRChg37.p13
 
-    curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_27/GRCh37_mapping/gencode.v27lift37.annotation.gtf.gz
+    curl -O ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_19/gencode.v19.annotation.gtf.gz
 
 Remove the `GL` chromosomes (all lines except the ones starting with `#` (comments) or `chr`):
 
-    zgrep -E '^(#|chr)' gencode.v27lift37.annotation.gtf.gz |
-    gzip -c >gencode.v27lift37.annotation-filtered.gtf.gz
+    zgrep -E '^(#|chr)' gencode.v19.annotation.gtf.gz |
+    gzip -c >gencode.v19.annotation-filtered.gtf.gz
 
-    ln -sf gencode.v27lift37.annotation-filtered.gtf.gz gencode.gtf.gz
+    ln -sf gencode.v19.annotation-filtered.gtf.gz gencode.gtf.gz
 
 ### dbSNP b150 GRCh37.p13
 
