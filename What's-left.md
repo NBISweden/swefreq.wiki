@@ -29,7 +29,7 @@ _Done-ish_
 
 ## US06 Browse datasets
 * Demonstrate setting up Genome browser for second dataset
-* Update links in browser headers (auto-rendered)
+* Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
 * _need help to define what more is left_
 
 ## US07 Beacon access
