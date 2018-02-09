@@ -15,7 +15,8 @@ _Epic epic_
 
 ### US01:03 Clear interface
 * User account UI (upload credentials etc)
-* Other
+* Search field for datasets
+* Pagination for dataset listing
 
 ## US02 Describe dataset
 _Done-ish_
