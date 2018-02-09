@@ -2,11 +2,11 @@
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
   * Add test dataset
-* New SweGen dataset release w/o "allele freq"
-* New browser release not showing allele freq's
-* Scripts or checklists (procedures) for loading vcf data to genome browser instance
-* Bioschemas markup for datasets and site
-* Separate database field (and GUI rendering) for specified instructions and contact details
+  * Scripts or checklists (procedures) for loading vcf data to genome browser instance
+* New browser release not showing allele freq's (_US06 - Browse datasets_)
+  * New SweGen dataset release w/o "allele freq"
+* Bioschemas markup for datasets and site (_US14 - Bioschema markup of datasets_)
+* Separate database field (and GUI rendering) for specified instructions and contact details (_US02:05 Request access to individual data_)
 
 Sprint review **26 February, 10:00 - E10:2309**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
