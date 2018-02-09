@@ -36,11 +36,23 @@ _Push to separate project?_
 ### US07:02 ELIXIR Beacon
 * Deploy and integrate ELIXIR Beacon reference implementation for all datasets
 
-
+## US14 Bioschema markup of datasets
+* Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata
+* Add bioschema _DataCatalog_ metadata to front page 
 
 # _Should_ User Stories
 
-## US07:01 Query same variant in several datasets
+### US07:01 Query same variant in several datasets
 * Put a pan-beacon, over all datasets
 
-### 
+## US08 Dataset statistics
+
+### US08:01 Rudimentary statistics
+* Add view for dataset admins to show who has downloaded a dataset
+
+## US10 Server monitoring
+* Make current server monitoring implementation available, visible and *documented* for future Resource support personnel
+
+## US13 SweFreq Maintenance Strategy
+* Write _Roadmap_ and _Operation procedures_ documents
+
