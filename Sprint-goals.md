@@ -1,3 +1,15 @@
+## Sprint 19
+* Adding a new dataset (_US01:02 - Add dataset_)
+  * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
+  * Add test dataset
+* New SweGen dataset release w/o "allele freq"
+* New browser release not showing allele freq's
+* Bioschemas markup for datasets and site
+
+
+Sprint review **26 February, 10:00 - E10:3314**  
+_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
+
 ## Sprint 18
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
