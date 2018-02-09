@@ -1,4 +1,4 @@
-# Must USs
+# _Must_ User Stories
 
 ## US01 Share a dataset
 _Epic epic_
@@ -25,7 +25,22 @@ _Done-ish_
 ### US02:05 Request access to individual data
 * Separate database field (and GUI rendering) for specified instructions and contact details
 
-### US06 Browse datasets
-* _need help to define what's left_
+## US06 Browse datasets
+* Demonstrate setting up Genome browser for second dataset
+* Update links in browser headers (auto-rendered)
+* _need help to define what more is left_
+
+## US07 Beacon access
+_Push to separate project?_
+
+### US07:02 ELIXIR Beacon
+* Deploy and integrate ELIXIR Beacon reference implementation for all datasets
 
 
+
+# _Should_ User Stories
+
+## US07:01 Query same variant in several datasets
+* Put a pan-beacon, over all datasets
+
+### 
