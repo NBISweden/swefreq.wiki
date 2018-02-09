@@ -8,6 +8,7 @@ _Epic epic_
 
 ### USO1:02 Add dataset
 * Script for loading dataset metadata to database - **done?**
+  * GUI for defining metadata? (Should)
 * Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
 * Scripts or checklists (procedures) for loading vcf data to genome browser instance
 * _Other?_
