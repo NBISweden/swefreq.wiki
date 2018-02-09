@@ -8,8 +8,7 @@
 * Bioschemas markup for datasets and site
 * Separate database field (and GUI rendering) for specified instructions and contact details
 
-
-Sprint review **26 February, 10:00 - E10:3314**  
+Sprint review **26 February, 10:00 - E10:2309**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
 
 ## Sprint 18
