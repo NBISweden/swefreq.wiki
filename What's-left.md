@@ -4,57 +4,57 @@
 _Epic epic_
 
 ### US01:01 Standard ingestion format
-- [ ] Document the specification of the vcf format needed for loading data to the Genome Browser
+* [ ] Document the specification of the vcf format needed for loading data to the Genome Browser
 
 ### USO1:02 Add dataset
-* Script for loading dataset metadata to database - **done?**
-  * GUI for defining metadata? (Should)
-* Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
-* Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) 
-* _Other?_
+* [ ] Script for loading dataset metadata to database - **done?**
+  * [ ] GUI for defining metadata? (Should)
+* [ ] Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
+* [ ] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) 
+* [ ] _Other?_
 
 ### US01:03 Clear interface
-* User account UI (upload credentials etc)
-* Search field for datasets
-* Pagination for dataset listing
+* [ ] User account UI (upload credentials etc)
+* [ ] Search field for datasets
+* [ ] Pagination for dataset listing
 
 ## US02 Describe dataset
 _Done-ish_
 
 ### US02:01 Metadata editing
-* Metadata editing interface (GUI or script)
+* [ ] Metadata editing interface (GUI or script)
 
 ### US02:05 Request access to individual data
-* Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
+* [ ] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
 
 ## US06 Browse datasets
-* Demonstrate setting up Genome browser for second dataset
-* Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
-* _need help to define what more is left_
+* [ ] Demonstrate setting up Genome browser for second dataset
+* [ ] Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
+* [ ] _More?_
 
 ## US07 Beacon access
 _Push to separate project?_
 
 ### US07:02 ELIXIR Beacon
-* Deploy and integrate ELIXIR Beacon reference implementation for all datasets
+* [ ] Deploy and integrate ELIXIR Beacon reference implementation for all datasets
 
 ## US14 Bioschema markup of datasets
-* Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata - [#435](https://github.com/NBISweden/swefreq/issues/435)
-* Add bioschema _DataCatalog_ metadata to site front page  - [#436](https://github.com/NBISweden/swefreq/issues/436)
+* [ ] Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata - [#435](https://github.com/NBISweden/swefreq/issues/435)
+* [ ] Add bioschema _DataCatalog_ metadata to site front page  - [#436](https://github.com/NBISweden/swefreq/issues/436)
 
 # _Should_ User Stories
 
 ### US07:01 Query same variant in several datasets
-* Put a pan-beacon, over all datasets
+* [ ] Put a pan-beacon, over all datasets
 
 ## US08 Dataset statistics
 
 ### US08:01 Rudimentary statistics
-* Add view for dataset admins to show who has downloaded a dataset
+* [ ] Add view for dataset admins to show who has downloaded a dataset
 
 ## US10 Server monitoring
-* Make current server monitoring implementation available, visible and *documented* for future Resource support personnel
+* [ ] Make current server monitoring implementation available, visible and *documented* for future Resource support personnel
 
 ## US13 SweFreq Maintenance Strategy
-* Write _Roadmap_ and _Operation procedures_ documents
+* [ ] Write _Roadmap_ and _Operation procedures_ documents
 
