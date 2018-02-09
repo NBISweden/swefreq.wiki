@@ -4,7 +4,9 @@
   * Add test dataset
 * New SweGen dataset release w/o "allele freq"
 * New browser release not showing allele freq's
+* Scripts or checklists (procedures) for loading vcf data to genome browser instance
 * Bioschemas markup for datasets and site
+* Separate database field (and GUI rendering) for specified instructions and contact details
 
 
 Sprint review **26 February, 10:00 - E10:3314**  
