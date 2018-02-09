@@ -15,5 +15,6 @@
 
 ### Project activities
 * [Sprint goals](https://github.com/NBISweden/swefreq/wiki/Sprint-goals)
+* [What's left](https://github.com/NBISweden/swefreq/wiki/What's-left)
 * [Developer's Thoughts](https://github.com/NBISweden/swefreq/wiki/Developer's-Thoughts-(SweFreq-NG))
 * [Database schema](https://github.com/NBISweden/swefreq/wiki/Database-Schema)
