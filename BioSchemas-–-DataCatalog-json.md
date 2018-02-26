@@ -21,7 +21,7 @@
         "url": "https://www.gnu.org/licenses/gpl-3.0.en.html"
     }, 
 // Vi har ingen SweFreq publikation så det här utgår (ja, jag vet att man inte kan kommentera i json...)
-//    "publication": { // Det här är SweGen-publikationen
+//    "publication": { // Det här är SweGen-publikationen, inte SweFreq
 //      "@id": "https://www.nature.com/articles/ejhg2017130",
 //      "@type": "PublicationEvent",
 //      "name": "SweGen: a whole-genome data resource of genetic variability in a cross-section of the Swedish population",
