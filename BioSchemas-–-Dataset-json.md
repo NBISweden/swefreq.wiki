@@ -29,14 +29,9 @@
     "datePublished": "YYYY-MM-DD",
     "fileFormat":"vcf",
     "publication": { 
-        "@id": "https://www.nature.com/articles/ejhg2017130",
         "@type": "PublicationEvent",
-        "name": "SweGen: a whole-genome data resource of genetic variability in a cross-section of the Swedish population", 
-        "sameAs": [
-          "https://dx.doi.org/10.1038/ejhg.2017.130" // Hmmm, det här kanske är den enda info vi har för publikationer
-        ]
+        "@id": "https://dx.doi.org/10.1038/ejhg.2017.130" // Hmmm, det här kanske är den enda info vi har för   
     }
-
   }
 }
 ```
