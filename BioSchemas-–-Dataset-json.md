@@ -26,7 +26,16 @@
     "licence": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms", // dataset_version: terms
     "measurementTechnique": "Illumina HiSeq X", //dataset: seq_tech,
     "datePublished": "YYYY-MM-DD",
-    "fileFormat":"vcf"
+    "fileFormat":"vcf",
+    "publication": { // Det här är SweGen-publikationen, inte SweFreq
+        "@id": "https://www.nature.com/articles/ejhg2017130",
+        "@type": "PublicationEvent",
+        "name": "SweGen: a whole-genome data resource of genetic variability in a cross-section of the Swedish population",
+        "sameAs": [
+          "https://dx.doi.org/10.1038/ejhg.2017.130"
+        ]
+    }
+
   }
 }
 ```
