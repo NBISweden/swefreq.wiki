@@ -14,7 +14,7 @@ _Epic epic_
 * [ ] _Other?_
 
 ### US01:03 Clear interface
-* [ ] User account UI (upload credentials etc)
+* [ ] User account UI (upload credentials etc) - [#444](https://github.com/NBISweden/swefreq/issues/444)
 * [ ] Search field for datasets
 * [ ] Pagination for dataset listing
 
