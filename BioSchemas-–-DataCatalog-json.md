@@ -3,6 +3,9 @@
     "@context": "http://schema.org/",
     "@type": "DataCatalog",
     "name": "SweFreq",
+    "alternateName": [
+        "The Swedish Frequency resource for genomics"
+    ]
     "description": "The Swedish Frequency resource for genomics (SweFreq) is a website developed to make genomic datasets more findable and accessible in order to promote collaboration, new research and increase public benefit.",
     "url": "https://swefreq.nbis.se/",
     "provider": {
