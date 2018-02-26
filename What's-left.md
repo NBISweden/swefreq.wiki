@@ -6,7 +6,7 @@ _Epic epic_
 ### US01:01 Standard ingestion format
 * [ ] Document the specification of the vcf format needed for loading data to the Genome Browser
 
-### USO1:02 Add dataset
+### US01:02 Add dataset
 * [ ] Script for loading dataset metadata to database - **done?**
   * [ ] GUI for defining metadata? (Should)
 * [ ] Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
