@@ -1,4 +1,4 @@
-```json
+```javascript
 {
     "@context": "http://schema.org/",
     "@type": "DataCatalog",
