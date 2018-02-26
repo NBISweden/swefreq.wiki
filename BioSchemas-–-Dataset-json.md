@@ -9,7 +9,7 @@
     "url": "https://swefreq.nbis.se/dataset/SweGen/YYYYMMDD",
     "identifier": "SweGen",
     "keywords": [ // t.ex. sample_set: ethnicity + collection, dataset: seq_type & seq_tech
-        "WGS", "Illumina HiSeq X", "Swedish Twin Registry", "Sweden"
+        "genome variation", "WGS", "Illumina HiSeq X", "Swedish Twin Registry", "Sweden"
     ],
     "includedinDataCatalog": {
         "@type": "DataCatalog",
@@ -24,12 +24,10 @@
              ""
         }
     ],
-    "licence": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms",
+    "licence": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms", // dataset_version: terms
     "measurementTechnique": "Illumina HiSeq X", //dataset: seq_tech,
-  "dateCreated": "2015-09-23T",
-  "datePublished": "2016-12-15T",
-  "dateModified": "2016-12-15T",
-  "fileFormat":""
+    "datePublished": "YYYY-MM-DD",
+    "fileFormat":"vcf"
   }
 }
 ```
