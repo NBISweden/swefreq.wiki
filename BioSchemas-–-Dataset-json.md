@@ -20,8 +20,7 @@
         {
              "@type": "Person",
              "name": "Ulf Gyllenstén", //study: pi_name
-             "email": "name@place.se", //study: pi_email
-             ""
+             "email": "name@place.se" //study: pi_email
         }
     ],
     "licence": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms", // dataset_version: terms
