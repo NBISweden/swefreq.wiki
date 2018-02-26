@@ -1,3 +1,5 @@
+.. code-block:: json 
+
 {
     "@context": "http://schema.org/",
     "@type": "DataCatalog",
