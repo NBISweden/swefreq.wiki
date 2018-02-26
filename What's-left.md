@@ -28,7 +28,7 @@ _Done-ish_
 * [x] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
 
 ## US06 Browse datasets
-* [ ] Demonstrate setting up Genome browser for second dataset
+* [ ] Demonstrate setting up Genome browser for second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
 * [ ] Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
 * [ ] _More?_
 
