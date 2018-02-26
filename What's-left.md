@@ -25,7 +25,7 @@ _Done-ish_
 * [ ] Metadata editing interface (GUI or script)
 
 ### US02:05 Request access to individual data
-* [ ] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
+* [x] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
 
 ## US06 Browse datasets
 * [ ] Demonstrate setting up Genome browser for second dataset
