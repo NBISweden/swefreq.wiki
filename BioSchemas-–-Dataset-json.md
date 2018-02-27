@@ -3,7 +3,7 @@
   "dataset": {
     "@context": "http://schema.org",
     "@type": "Dataset",
-    "version": "YYYYMMDD"
+    "version": "YYYYMMDD",
     "name": "SweGen Variant Frequency Dataset",
     "description": "This dataset contains whole-genome variant frequencies for 1000 Swedish individuals generated within the SweGen project. The frequency data is intended to be used as a resource for the research community and clinical genetics laboratories. Please note that the 1000 individuals included in the SweGen project represent a cross-section of the Swedish population and that no disease information has been used for the selection. The frequency data may therefore include genetic variants that are associated with, or causative of, disease.",
     "url": "https://swefreq.nbis.se/dataset/SweGen/YYYYMMDD",
@@ -24,7 +24,7 @@
              "email": "name@place.se" //study: pi_email
         }
     ],
-    "licence": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms", // dataset_version: terms
+    "license": "https://swefreq.nbis.se/dataset/SweGen/version/YYYYMMDD/terms", // dataset_version: terms
     "measurementTechnique": "Illumina HiSeq X", //dataset: seq_tech,
     "datePublished": "YYYY-MM-DD",
     "fileFormat":"vcf",
