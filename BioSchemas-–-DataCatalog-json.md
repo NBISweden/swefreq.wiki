@@ -19,7 +19,7 @@
         "url": "https://nbis.se/"
     },
     "datePublished": "2016-12-23",
-    "dateModified": "YYYY-MM-DD", //datum för site ändring eller nytt dataset/datasetsversion
+    "dateModified": "YYYY-MM-DD", //datum för site-ändring eller nytt dataset/datasetsversion
     "license": {
         "@type": "CreativeWork",
         "name": "GNU General Public License v3.0",
