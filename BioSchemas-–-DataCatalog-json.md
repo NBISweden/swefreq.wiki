@@ -11,6 +11,7 @@
     "provider": {
         "@type": "Organization",
         "name": "NBIS - National Bioinformatics Infrastructure Sweden",
+        "alternateName": "ELIXIR Sweden",
         "logo": "http://nbis.se/assets/img/logos/nbislogo-green.svg",
         "url": "https://nbis.se/"
     },
