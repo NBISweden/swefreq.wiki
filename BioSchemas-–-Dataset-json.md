@@ -1,6 +1,5 @@
 ```javascript
 {
-  "dataset": {
     "@context": "http://schema.org",
     "@type": "Dataset",
     "version": "YYYYMMDD",
@@ -32,6 +31,6 @@
         "@type": "PublicationEvent",
         "@id": "https://dx.doi.org/10.1038/ejhg.2017.130" // Hmmm, det här kanske är den enda info vi har för   
     }
-  }
 }
+
 ```
