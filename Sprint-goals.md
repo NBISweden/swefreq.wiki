@@ -1,3 +1,16 @@
+## Sprint 21
+* Adding a new dataset (_US01:02 - Add dataset_)
+  * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
+  * [#431](https://github.com/NBISweden/swefreq/issues/431) Add test dataset
+  * [#432](https://github.com/NBISweden/swefreq/issues/432) Scripts or checklists (procedures) for loading vcf data to genome browser instance
+* [#433](https://github.com/NBISweden/swefreq/issues/433) New browser release not showing allele freq's (_US06 - Browse datasets_)
+  * [#434](https://github.com/NBISweden/swefreq/issues/434) New SweGen dataset release w/o "allele freq" (_US01:02 - Add dataset_)
+* [#435](https://github.com/NBISweden/swefreq/issues/435) & [#436](https://github.com/NBISweden/swefreq/issues/436) Bioschemas markup for datasets and site (_US14 - Bioschema markup of datasets_)
+* [#444](https://github.com/NBISweden/swefreq/issues/444) User account UI (upload credentials etc)
+
+Sprint review **29 March, 9:00 - E10:3309**  
+_Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
+
 ## Sprint 20
 * Adding a new dataset (_US01:02 - Add dataset_)
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
