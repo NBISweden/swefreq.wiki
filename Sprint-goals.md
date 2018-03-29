@@ -5,6 +5,7 @@
   * [#435](https://github.com/NBISweden/swefreq/issues/435) & [#436](https://github.com/NBISweden/swefreq/issues/436) Bioschemas markup for datasets and site (_US14 - Bioschema markup of datasets_)
   * [#444](https://github.com/NBISweden/swefreq/issues/444) User account UI (upload credentials etc)
   * [#437](https://github.com/NBISweden/swefreq/issues/437)  Separate database field (and GUI rendering) for specified instructions and contact details (_US02:05 Request access to individual data_)
+  * [#449](https://github.com/NBISweden/swefreq/issues/449) Update the Elixir OIDC endpoint
 
 Sprint review **13 April, 14:30 - E10:2309**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
