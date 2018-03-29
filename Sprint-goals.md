@@ -7,7 +7,7 @@
   * [#437](https://github.com/NBISweden/swefreq/issues/437)  Separate database field (and GUI rendering) for specified instructions and contact details (_US02:05 Request access to individual data_)
   * [#449](https://github.com/NBISweden/swefreq/issues/449) Update the Elixir OIDC endpoint
 
-Sprint review **13 April, 14:30 - E10:2309**  
+Sprint review **13 April, 14:30 - E10:3309**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
 
 ## Sprint 21
