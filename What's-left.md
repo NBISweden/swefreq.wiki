@@ -4,13 +4,13 @@
 _Epic epic_
 
 ### US01:01 Standard ingestion format
-* [ ] Document the specification of the vcf format needed for loading data to the Genome Browser
+* [ ] Document the specification of the vcf format needed for loading data to the Genome Browser (which fields are needed)
 
 ### US01:02 Add dataset
 * [ ] Script for loading dataset metadata to database - **done?**
   * [ ] GUI for defining metadata? (Should)
 * [ ] Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
-* [ ] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) 
+* [x] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) - _Andreas add link_
 * [ ] _Other?_
 
 ### US01:03 Clear interface
@@ -22,10 +22,10 @@ _Epic epic_
 _Done-ish_
 
 ### US02:01 Metadata editing
-* [ ] Metadata editing interface (GUI or script)
+* [ ] Metadata editing interface (GUI or script) (Could)
 
 ### US02:05 Request access to individual data
-* [ ] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
+* [x] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
 
 ## US06 Browse datasets
 * [ ] Demonstrate setting up Genome browser for second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
