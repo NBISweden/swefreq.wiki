@@ -6,8 +6,9 @@
 *  Update links in browser headers (auto-rendered) - #362
 
 
-Sprint review **13 April, 14:30 - E10:3309**  
+Sprint review **4 May, 14:30 - E10:3309**  
 _Join from PC, Mac, Linux, iOS or Android: https://sunet.zoom.us/j/435963356_
+
 ## Sprint 22
 * Release everything
   * [#369](https://github.com/NBISweden/swefreq/issues/369) Set up sftp inbox
