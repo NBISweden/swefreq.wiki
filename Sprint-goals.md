@@ -3,7 +3,7 @@
   * SweFreq
   * GenomeBrowser
   * Documentation?
-*  Update links in browser headers (auto-rendered) - #362
+*  Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
 
 
 Sprint review **4 May, 14:30 - E10:3309**  
