@@ -14,7 +14,7 @@ _Epic epic_
 * [ ] _Other?_
 
 ### US01:03 Clear interface
-* [ ] User account UI (upload credentials etc) - [#444](https://github.com/NBISweden/swefreq/issues/444)
+* [x] User account UI (upload credentials etc) - [#444](https://github.com/NBISweden/swefreq/issues/444)
 * [ ] Search field for datasets
 * [ ] Pagination for dataset listing
 
@@ -25,7 +25,7 @@ _Done-ish_
 * [ ] Metadata editing interface (GUI or script)
 
 ### US02:05 Request access to individual data
-* [x] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
+* [ ] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
 
 ## US06 Browse datasets
 * [ ] Demonstrate setting up Genome browser for second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
@@ -39,8 +39,8 @@ _Push to separate project?_
 * [ ] Deploy and integrate ELIXIR Beacon reference implementation for all datasets
 
 ## US14 Bioschema markup of datasets
-* [ ] Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata - [#435](https://github.com/NBISweden/swefreq/issues/435)
-* [ ] Add bioschema _DataCatalog_ metadata to site front page  - [#436](https://github.com/NBISweden/swefreq/issues/436)
+* [x] Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata - [#435](https://github.com/NBISweden/swefreq/issues/435)
+* [x] Add bioschema _DataCatalog_ metadata to site front page  - [#436](https://github.com/NBISweden/swefreq/issues/436)
 
 # _Should_ User Stories
 
