@@ -10,7 +10,7 @@ _Epic epic_
 * [ ] Script for loading dataset metadata to database - **done?**
   * [ ] GUI for defining metadata? (Should)
 * [ ] Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
-* [x] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) - _Andreas add link_
+* [x] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432) - https://github.com/NBISweden/swefreq-browser/blob/develop/docs/README-loading_data.txt
 * [ ] _Other?_
 
 ### US01:03 Clear interface
