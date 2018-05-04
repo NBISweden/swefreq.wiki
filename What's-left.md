@@ -24,7 +24,7 @@ _Epic epic_
 _Done-ish_
 
 ### US02:01 Metadata editing
-* [ ] Metadata editing interface (GUI or script) (Could)
+* [ ] (_Metadata editing interface (GUI or script) (Could)_ )
 
 ### US02:05 Request access to individual data
 * [x] Separate database field (and GUI rendering) for specified instructions and contact details - [#437](https://github.com/NBISweden/swefreq/issues/437)
