@@ -8,7 +8,7 @@ _Epic epic_
 
 ### US01:02 Add dataset
 * [ ] Script for loading dataset metadata to database - **done?**
-  * [ ] GUI for defining metadata? (Should)
+  * [ ] (_GUI for defining metadata? (Should)_ )
 * [ ] Scripts or checklists (procedures) for setting up genome browser instances for new datasets (?)
   * This may refer to documentation of deployment of the browser (using Ansible). Or it may, more likely, refer to loading new datasets in a previously deployed browser, and making it available publicly.  This is in part documented in the link below (the data loading bit, and how to write the `settings.json` file to point to the correct database/collection), but it also is connected to deployment as the portal must be made aware of the new dataset/dataset version.
 * [x] Scripts or checklists (procedures) for loading vcf data to genome browser instance - [#432](https://github.com/NBISweden/swefreq/issues/432)
