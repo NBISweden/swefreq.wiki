@@ -44,6 +44,8 @@ _Push to separate project?_
 * [x] Add bioschema _Dataset_ metadata to dataset pages, generated from available metadata - [#435](https://github.com/NBISweden/swefreq/issues/435)
 * [x] Add bioschema _DataCatalog_ metadata to site front page  - [#436](https://github.com/NBISweden/swefreq/issues/436)
 
+---
+
 # _Should_ User Stories
 
 ### US07:01 Query same variant in several datasets
