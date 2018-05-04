@@ -1,3 +1,13 @@
+## Sprint 24
+* Demonstrate adding of second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
+  * SweFreq
+  * GenomeBrowser
+  * Checklist for adding a dataset
+*  Browser integration tab - [#362](https://github.com/NBISweden/swefreq/issues/362)
+
+Sprint review **18 May, 10:00 - E10:3309**  
+_https://sunet.zoom.us/j/435963356_
+
 ## Sprint 23
 * Demonstrate adding of second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
   * SweFreq
