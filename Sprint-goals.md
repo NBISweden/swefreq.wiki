@@ -5,7 +5,7 @@
   * Checklist for adding a dataset
 *  Browser integration tab - [#362](https://github.com/NBISweden/swefreq/issues/362)
 
-Sprint review **1 June, 14:00 - E10:3309**  
+Sprint review **1 June, 11:00 - E10:3309**  
 _https://sunet.zoom.us/j/435963356_
 
 ## Sprint 24
