@@ -1,3 +1,12 @@
+## Sprint 26
+* Adding of ACpop dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
+  * SweFreq
+  * GenomeBrowser
+*  Browser integration tab - [#362](https://github.com/NBISweden/swefreq/issues/362)
+
+Sprint review **21 June, 14:30 - E10:3309**  
+_https://sunet.zoom.us/j/435963356_
+
 ## Sprint 25
 * Demonstrate adding of second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
   * SweFreq
