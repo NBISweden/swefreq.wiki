@@ -1,3 +1,10 @@
+## Sprint 27
+* Finalize adding of ACpop dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
+* Browser integration tab in Prod - [#362](https://github.com/NBISweden/swefreq/issues/362)
+
+Sprint review **13 August, 13:00 - E10:3309**  
+_https://sunet.zoom.us/j/435963356_
+
 ## Sprint 26
 * Adding of ACpop dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
   * SweFreq
