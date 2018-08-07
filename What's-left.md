@@ -31,7 +31,7 @@ _Done-ish_
 
 ## US06 Browse datasets
 * [ ] Demonstrate setting up Genome browser for second dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
-* [ ] Update links in browser headers (auto-rendered) - [#362](https://github.com/NBISweden/swefreq/issues/362)
+* [x] Browser integration - [#362](https://github.com/NBISweden/swefreq/issues/362)
 * [ ] _More?_
 
 ## US07 Beacon access
