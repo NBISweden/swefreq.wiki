@@ -1,3 +1,13 @@
+## Sprint 28
+* Add new ACpop dataset - [#475](https://github.com/NBISweden/swefreq/issues/475)
+* Method for completely new user to get SFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
+* Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
+* PostgreSQL database ready for beacon - [#482](https://github.com/NBISweden/swefreq/issues/482)
+
+Sprint review **TBA**  
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 27
 * Finalize adding of ACpop dataset - [#431](https://github.com/NBISweden/swefreq/issues/431)
 * Browser integration tab in Prod - [#362](https://github.com/NBISweden/swefreq/issues/362)
