@@ -1,10 +1,25 @@
+## Sprint 29
+* Add new ACpop dataset - [#475](https://github.com/NBISweden/swefreq/issues/475)
+  * Speed thinning
+* Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
+* Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
+  * Into production.
+* PostgreSQL database ready for beacon - [#482](https://github.com/NBISweden/swefreq/issues/482)
+  * Finnish compatibility
+  * Test beacon in dev container
+* Test PostgreSQL user credential against frontend
+
+Sprint review **3 December 13:00 - E10:3314**  
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 28
 * Add new ACpop dataset - [#475](https://github.com/NBISweden/swefreq/issues/475)
-* Method for completely new user to get SFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
+* Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
 * Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
 * PostgreSQL database ready for beacon - [#482](https://github.com/NBISweden/swefreq/issues/482)
 
-Sprint review **19 August, 13:00 - E10:3314**  
+Sprint review **19 November, 13:00 - E10:3314**  
 _https://sunet.zoom.us/j/435963356_
 
 
