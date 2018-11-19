@@ -4,7 +4,7 @@
 * Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
 * PostgreSQL database ready for beacon - [#482](https://github.com/NBISweden/swefreq/issues/482)
 
-Sprint review **TBA**  
+Sprint review **19 August, 13:00**  
 _https://sunet.zoom.us/j/435963356_
 
 
