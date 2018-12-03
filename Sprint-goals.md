@@ -1,4 +1,19 @@
 ## Sprint 29
+* Have new ACpop dataset visible in dev web.
+* Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
+* Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
+  * Into production.
+* Beacon 1.0
+  * PostgreSQL database ready for beacon - [#482](https://github.com/NBISweden/swefreq/issues/482)
+  * Swegen data in postgres database
+  * Beacon running on hz
+  * Exposed to the internet
+* Test PostgreSQL user credential against frontend
+
+Sprint review **17 december, 13:00 - E10:3314**  
+_https://sunet.zoom.us/j/435963356_
+
+## Sprint 29
 * Add new ACpop dataset - [#475](https://github.com/NBISweden/swefreq/issues/475)
   * Speed thinning
 * Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
