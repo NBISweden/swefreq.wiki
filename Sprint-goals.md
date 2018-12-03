@@ -1,4 +1,4 @@
-## Sprint 29
+## Sprint 30
 * Have new ACpop dataset visible in dev web.
 * Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
 * Correct source IPs in tornado logs - [#481](https://github.com/NBISweden/swefreq/issues/481)
