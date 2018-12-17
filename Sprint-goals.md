@@ -1,3 +1,17 @@
+## Sprint 31
+
+* Have new ACpop dataset privately visible in production web. [#492](https://github.com/NBISweden/swefreq/issues/493)
+* Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
+* Beacon 1.0
+  - Tests with randomised data
+  - Support more of the data model
+  - Join the Finnish network
+* Test PostgreSQL user credential against frontend on swefreq-dev
+
+Sprint review **14 January, 2019, 13:00 - XXX**  
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 30
 * Have new ACpop dataset visible in dev web. [#492](https://github.com/NBISweden/swefreq/issues/492)
 * Method for completely new user to get sFTP credentials - [#480](https://github.com/NBISweden/swefreq/issues/480)
