@@ -1,3 +1,24 @@
+## Sprint 32
+
+* Documentation - consolidate
+  - Put information on the meta-documentation page.
+* LoF Annotation of ACpop - #486
+* Database migration
+  - Mongo migration
+  - Test PostgreSQL user credential against frontend on swefreq-dev
+* Elastic 
+  - In Ansible (container name swefreq-monitoring)
+  - UI on https://swefreq.nbis.se/_monitoring
+* Beacon 1.0
+  - Generate a dataset with nonsensitive data
+    + Talk with the beacon project
+    + Should support all currently supported types of queries (1.0)
+  - Put Elixir Beacon nginx config in Ansible
+
+Sprint review **4 February, 2019, 13:00 - E10:3314**  
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 31
 
 * Have new ACpop dataset privately visible in production web. [#492](https://github.com/NBISweden/swefreq/issues/493)
