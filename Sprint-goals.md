@@ -8,7 +8,7 @@
   - Join the Finnish network
 * Test PostgreSQL user credential against frontend on swefreq-dev
 
-Sprint review **14 January, 2019, 13:00 - XXX**  
+Sprint review **14 January, 2019, 13:00 - E10:3314**  
 _https://sunet.zoom.us/j/435963356_
 
 
