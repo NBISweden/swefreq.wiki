@@ -3,7 +3,7 @@ List where everything is
 * sphinx example: [Lookups module](http://talavis.eu/swefreq_test/backend.modules.browser.lookups.html) (everything else needs to be adapted for docstring style etc.)
 
 
-In [swefreq-browser/doc](https://github.com/NBISweden/swefreq-browser/tree/develop/docs):
+In [swefreq-browser/docs](https://github.com/NBISweden/swefreq-browser/tree/develop/docs):
 
 * [NOTES-shared_data.txt](https://github.com/NBISweden/swefreq-browser/blob/develop/docs/NOTES-shared_data.txt)
 
