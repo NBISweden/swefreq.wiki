@@ -16,3 +16,9 @@ In [swefreq-browser/docs](https://github.com/NBISweden/swefreq-browser/tree/deve
 * [README-loading_data.txt](https://github.com/NBISweden/swefreq-browser/blob/develop/docs/README-loading_data.txt)
 
   A glorified "work log" for loading data into the MongoDB database using the original Python loading scripts of ExAC, also covering how to download and prepare the various bits of reference data for loading.  This document is updated for the way that we support multiple datasets in MongoDB.
+
+In swefreq-config:
+
+* README.md
+
+  Documents the container setup and procedure for deployment through Ansible, etc.
