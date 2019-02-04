@@ -22,3 +22,7 @@ In swefreq-config:
 * README.md
 
   Documents the container setup and procedure for deployment through Ansible, etc.
+
+In NBIS internal redmine system.
+
+* Information about system setup is in the [wiki](https://projects.nbis.se/projects/swefreq/wiki) of the old swefreq project.
