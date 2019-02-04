@@ -1,3 +1,20 @@
+## Sprint 33
+
+* Documentation - consolidate
+  - Documentation about code in the repo and generated to read the docs and/or sphinx?
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Database migration (Linus)
+  - Mongo migration
+  - Parser for loading vcf-data
+* Beacon 1.0
+  - Generate a dataset with nonsensitive data
+    + Should support all currently supported types of queries (1.0)
+  - Put Elixir Beacon nginx config in Ansible (JohanV)
+
+
+Sprint review **25 February, 2019, 13:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
 ## Sprint 32
 
 * Documentation - consolidate
