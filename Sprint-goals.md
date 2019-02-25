@@ -1,3 +1,30 @@
+## Sprint 34
+
+* Documentation - consolidate
+  - Documentation about code in the repo and generated to read the docs and/or sphinx?
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* RSID
+* Deploy before postgres migration
+  - `master` merge
+  - Deploy to production
+* Database migration (Linus)
+  - Postgres migration
+    - Test with complete datasets
+    - Reference genome in dataset_version table
+    - Merge to `develop`
+* Beacon 1.0
+  - Column(s) signalling inclusion of dataset in beacon and/or browser
+  - Put Elixir Beacon nginx config in Ansible (JohanV)
+  - 0/1 coordinate transformation
+  - More types of events, INV, DUP, MSNP(?)
+    - Do we have these in our datasets?
+    - Expand datamodel to include event type?
+
+
+Sprint review **11 March, 2019, 11:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 33
 
 * Documentation - consolidate
