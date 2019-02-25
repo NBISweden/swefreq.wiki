@@ -8,10 +8,11 @@
   - `master` merge
   - Deploy to production
 * Database migration (Linus)
-  - Postgres migration
-    - Test with complete datasets
+  - Postgres migration (`feature/postgres-database`)
     - Reference genome in dataset_version table
     - Merge to `develop`
+  - Browser migration to postgres
+    - Test with complete datasets
 * Beacon 1.0
   - Column(s) signalling inclusion of dataset in beacon and/or browser
   - Put Elixir Beacon nginx config in Ansible (JohanV)
