@@ -1,7 +1,7 @@
 ## Sprint 34
 
 * Documentation - consolidate
-  - Documentation about code in the repo and generated to read the docs and/or sphinx?
+  - Documentation about code in the repo and generated to read the docs!
   - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
 * RSID
 * Deploy before postgres migration
