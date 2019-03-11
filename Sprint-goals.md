@@ -1,3 +1,27 @@
+## Sprint 35
+
+* Documentation - consolidate
+  - Documentation about code in the repo and generated to read the docs!
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Deploy before postgres migration
+  - `master` merge
+  - Deploy to production
+* Database migration (Linus)
+  - Postgres migration (`feature/postgres-database`)
+    - Reference genome in dataset_version table
+    - Merge to `develop`
+  - Browser migration to postgres
+    - Create test datset
+* Beacon 1.0
+  - Put Elixir Beacon nginx config in Ansible (JohanV)
+  - Document what we support, what we don't support and what we are confused about. In `docs/` subfolder.
+     - Should include information about event types, what we have and how we support or not support them.
+
+
+Sprint review **25 March, 2019, 13:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 34
 
 * Documentation - consolidate
