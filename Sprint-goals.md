@@ -1,6 +1,6 @@
 ## Sprint 36
 
-* Documentation - consolidate
+* Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
   - Documentation about code in the repo and generated to read the docs!
   - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
 * Database migration (Linus)
