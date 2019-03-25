@@ -12,6 +12,7 @@
   - Controlled access - sondera terrängen.
   - Tests for BND, find some test-case.
 * Use new beacon on swefreq
+* SFTP should use postgres database.
 
 
 Sprint review **15 April, 2019, 14:00 - E10:3314**
