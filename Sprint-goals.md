@@ -13,6 +13,7 @@
   - Tests for BND, find some test-case.
 * Use new beacon on swefreq
 * SFTP should use postgres database.
+* Monitor request time in monitor with ⏰ 
 
 
 Sprint review **15 April, 2019, 14:00 - E10:3314**
