@@ -7,6 +7,8 @@
   - Merge `feature/browser-postgres` into `develop`.
 * Beacon
   - Handover mechanism
+     - Code in beacon
+     - URL handlers in browser
   - Controlled access - sondera terrängen.
   - Tests for BND, find some test-case.
 * Use new beacon on swefreq
