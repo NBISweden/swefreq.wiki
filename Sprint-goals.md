@@ -1,3 +1,21 @@
+## Sprint 36
+
+* Documentation - consolidate
+  - Documentation about code in the repo and generated to read the docs!
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Database migration (Linus)
+  - Merge `feature/browser-postgres` into `develop`.
+* Beacon
+  - Handover mechanism
+  - Controlled access - sondera terrängen.
+  - Tests for BND, find some test-case.
+* Use new beacon on swefreq
+
+
+Sprint review **15 April, 2019, 14:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 35
 
 * Documentation - consolidate
