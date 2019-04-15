@@ -1,3 +1,24 @@
+## Sprint 37
+
+* Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Keep all nucleotides in variants
+```
+22      20118621        .       TG      T,TGGG,TGGGG,TGG        172808 
+```
+* Beacon
+  - Controlled access - sondera terrängen.
+  - Tests for BND, find some test-case.
+* Use new beacon on swefreq
+* SFTP should use postgres database.
+* Change heading on `population frequencies` to `dataset frequencies` (including column header).
+* Ability to specify that a dataset don't need approval for downloads (still registered).
+
+
+Sprint review **29 April, 2019, 14:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 36
 
 * Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
