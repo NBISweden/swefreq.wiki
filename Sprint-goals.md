@@ -1,3 +1,29 @@
+## Sprint 38
+
+* Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Swefreq site
+  - sFTP should use postgres database.
+  - Bugfix, show variants when ALT=*
+  - Merge develop into master
+  - Make test deploy and rollback on dev
+  - Deploy to production
+* Beacon
+  - Deploy beacon to production
+  - Update fi beacon-network and the other beacon network (double check whether new datasets show up)
+  - Tests for BND, find some test-case.
+  - How and when is access levels for more detailed information defined in the specification
+* Create user stories for derived and/or related datasets
+  - HLA predictions
+  - Structural variants
+  - CYP
+  - Or just plain same study on the same dataset
+
+
+Sprint review **13 May, 2019, 14:00 - E10:3314**
+_https://sunet.zoom.us/j/435963356_
+
+
 ## Sprint 37
 
 * Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
