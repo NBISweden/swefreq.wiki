@@ -20,7 +20,7 @@
   - Or just plain same study on the same dataset
 
 
-Sprint review **13 May, 2019, 14:00 - E10:3314**
+Sprint review **13 May, 2019, 13:00 - E10:3314**
 _https://sunet.zoom.us/j/435963356_
 
 
