@@ -4,7 +4,7 @@
   - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
 * Bugfixing
 
-* Tuesday standups every other even week at 14.00.
+Tuesday standups every other even week at 14.00.
 
 
 
