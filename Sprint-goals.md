@@ -1,3 +1,13 @@
+## Until Autumn
+
+* Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
+  - System and processes in swefreq-config, in `docs` subdirectory (JohanV)
+* Bugfixing
+
+* Tuesday standups every other even week at 14.00.
+
+
+
 ## Sprint 38
 
 * Documentation - consolidate [Documentation](https://github.com/NBISweden/swefreq/wiki/Documentation)
